@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GhostGrid Archive</title>
+<meta name="description" content="Every GhostGrid report, day by day.">
+<meta name="theme-color" content="#07090D">
+<meta name="color-scheme" content="dark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Tektur:wght@800;900&family=Chakra+Petch:wght@400;500;600&family=Share+Tech+Mono&family=VT323&display=swap">
+<link rel="stylesheet" href="assets/app.css?v=1">
+<style>
+.months{display:flex;flex-direction:column;gap:18px}
+.month h2{font-family:var(--f-mono);font-weight:400;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--volt);margin:0 0 8px}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:8px}
+.day{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:2px;padding:8px 10px;background:rgba(0,0,0,.25);border-left:2px solid var(--line-hi);font-family:var(--f-mono);font-size:.78rem;color:var(--muted)}
+.day b{font-weight:400;color:var(--ink);font-size:.86rem}
+.day.urg{border-left-color:var(--alert)}
+.day:hover,.day:focus-visible,.day.sel{border-left-color:var(--accent);color:var(--accent);outline:none}
+.back{align-self:flex-start}
+.nav-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+</style>
+</head>
+<body>
+<div class="gridfx" aria-hidden="true"></div>
+<div class="wrap">
+  <header>
+    <div class="brand"><img class="brand-icon" src="icons/favicon.svg" alt="" width="40" height="40"><h1 aria-label="GhostGrid archive"><span class="w1">Ghost</span><span>/</span><span class="w2">Grid</span></h1></div>
+    <span class="stamp" id="stamp">ARCHIVE</span>
+  </header>
+  <div class="nav-row"><a class="gg-btn" href="./">◂ Live grid</a><span class="panel-meta">Every report the agents have saved, kept for good. Days are US Central time.</span></div>
+  <p class="notice" id="notice" hidden></p>
+  <section class="panel" id="search" aria-label="Search the archive day">
+    <span class="label" id="day-title">Pick a day</span>
+    <input class="gg-input" id="q" type="search" placeholder="Filter this day, e.g. tanker, Taiwan, CISA" hidden>
+  </section>
+  <section class="urgent" id="urgent" hidden><span class="label">Urgent that day</span><ul class="items" id="urgent-list"></ul></section>
+  <div class="topics" id="topics" hidden></div>
+  <div class="months" id="months"><div class="empty">Loading the archive…</div></div>
+  <footer>GhostGrid is an automated news summary, not an official alert service. Archived items are shown as they were reported at the time; later updates may have changed the picture, so follow the links to check them.</footer>
+</div>
+<script src="assets/archive.js?v=1"></script>
+</body>
+</html>

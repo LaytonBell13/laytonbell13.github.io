@@ -1,0 +1,130 @@
+{
+  "at": "2026-11-28T21:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "Fade Out – lowest state of readiness",
+    "level": 5,
+    "note": "Baseline; unofficial OSINT indicator"
+  },
+  "sections": {
+    "attacks": {
+      "items": [],
+      "note": "Nothing new",
+      "status": "quiet"
+    },
+    "china": {
+      "items": [
+        {
+          "source": "Focus Taiwan; Al Jazeera",
+          "text": "Taiwan's local elections concluded: KMT incumbent Chiang Wan-an held Taipei, while the DPP flipped Taichung and several counties (Hsinchu County, Yilan, Changhua, Chiayi City, Yunlin); Taiwan's defence ministry said 33 Chinese warplanes and 8 warships operated around Taiwan on Friday.",
+          "time": "Results through ~10:47 PM Taiwan time (14:47 UTC)",
+          "url": "https://focustaiwan.tw/politics/202611285002"
+        }
+      ],
+      "note": "Taiwan local elections; PLA activity",
+      "status": "new"
+    },
+    "cyber": {
+      "items": [],
+      "note": "Nothing new in the last two hours",
+      "status": "quiet"
+    },
+    "global": {
+      "items": [],
+      "note": "Nothing new",
+      "status": "quiet"
+    },
+    "iran": {
+      "items": [
+        {
+          "flag": "Claim by a party to the conflict",
+          "source": "Daily Beirut, citing Iranian official media",
+          "text": "Iran's army commander Amir Hatami said the Strait of Hormuz will stay closed until Iran's 'seven conditions' are met and warned the closure would tighten day by day, per Iranian official media.",
+          "time": "Nov 28, ~7:42 PM (time zone not stated)",
+          "url": "https://dailybeirut.com/en/world/iran-army-chief-orders-tighter-strait-of-hormuz-closure/"
+        },
+        {
+          "flag": "Claim by a party to the conflict",
+          "source": "CBNC News; Middle East Eye",
+          "text": "Iran's deputy navy operations chief Farhad Fattahi told state TV that plans to break the US blockade are ready and await an order; this follows CENTCOM's rebuttal (posted overnight) of Iranian navy claims about the USS Abraham Lincoln, retaken tankers and Hormuz tolls.",
+          "time": "Nov 28 (exact time not given)",
+          "url": "https://cbnc.com/centcom-iran-no-longer-has-a-navy-blockade-threat/"
+        }
+      ],
+      "note": "Iranian military statements on Hormuz and the US blockade",
+      "status": "new"
+    },
+    "nk": {
+      "items": [],
+      "note": "Nothing new",
+      "status": "quiet"
+    },
+    "outages": {
+      "items": [
+        {
+          "flag": "Unverified",
+          "source": "JKN News citing Downdetector",
+          "text": "World of Warcraft: Downdetector flagged rising connectivity/gameplay reports starting ~20:25 UTC; Blizzard had not confirmed an outage.",
+          "time": "Nov 28, from ~20:25 UTC",
+          "url": "https://news.jkn.co.kr/editions/english/post/1130413"
+        },
+        {
+          "flag": "Unverified",
+          "source": "JKN News citing Downdetector",
+          "text": "Fortnite: Downdetector flagged user reports from ~19:11 UTC, but Epic's status page showed all systems operational; may already be easing.",
+          "time": "Nov 28, from ~19:11 UTC",
+          "url": "https://news.jkn.co.kr/editions/english/post/1130360"
+        }
+      ],
+      "note": "Two gaming services flagged by Downdetector",
+      "status": "new"
+    },
+    "pizzint": {
+      "items": [],
+      "note": "DOUGHCON 5 (baseline). Nothing new on the Hormuz tracker (latest UKMTO entry May 26; transit panel still loading)",
+      "status": "quiet"
+    },
+    "russia": {
+      "items": [],
+      "note": "Nothing new",
+      "status": "quiet"
+    },
+    "ufo": {
+      "items": [],
+      "note": "Nothing new",
+      "status": "quiet"
+    },
+    "ukraine": {
+      "items": [],
+      "note": "Nothing new",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Claims by parties to the conflict",
+          "source": "Al Jazeera",
+          "text": "Ukraine's Defence Ministry said it struck the Novoshakhtinsk refinery in Rostov region (second time in five days) and oil facilities in Samara and Bashkortostan; Russia's Defence Ministry said it downed 1,246 Ukrainian drones overnight.",
+          "time": "Nov 28",
+          "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
+        },
+        {
+          "source": "Al Jazeera; Kyiv Independent",
+          "text": "Russian drone attacks killed at least 10 civilians, including seven in an attack on an enterprise in Nizhyn (Chernihiv region) and one in Kyiv, where a critical infrastructure facility was hit; Ukraine's Air Force reported 162 drones launched overnight, 141 downed or suppressed.",
+          "time": "Nov 28",
+          "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
+        },
+        {
+          "flag": "Unverified; claim by a party to the conflict",
+          "source": "Kyiv Independent",
+          "text": "Kyiv Independent reports Ukraine launched a large drone attack on Moscow Oblast (reportedly 460 drones) and that Ukraine says it hit a base of Russia's 'Rubicon' drone unit in occupied Zaporizhzhia Oblast, claiming over 30 killed.",
+          "time": "Nov 28 (page updated ~9:12 PM Kyiv time)",
+          "url": "https://kyivindependent.com/"
+        }
+      ],
+      "note": "Heavy drone and strike exchanges reported Nov 28",
+      "status": "new"
+    }
+  },
+  "urgent": []
+}

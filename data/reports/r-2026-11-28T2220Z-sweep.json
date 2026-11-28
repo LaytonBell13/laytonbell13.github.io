@@ -1,0 +1,72 @@
+{
+  "at": "2026-11-28T22:20:00Z",
+  "sections": {
+    "china": {
+      "items": [],
+      "note": "No new US-China items found for the last ~5 hours.",
+      "status": "quiet"
+    },
+    "flights": {
+      "items": [],
+      "note": "No new military air or naval movement reports found for the last ~5 hours.",
+      "status": "quiet"
+    },
+    "grid": {
+      "items": [],
+      "note": "No new large outages or infrastructure incidents found for the last ~5 hours.",
+      "status": "quiet"
+    },
+    "health": {
+      "items": [],
+      "note": "No new CDC HAN, WHO declaration or wide recall found for the last ~5 hours.",
+      "status": "quiet"
+    },
+    "indpak": {
+      "items": [],
+      "note": "No new India-Pakistan items found for the last ~5 hours.",
+      "status": "quiet"
+    },
+    "latam": {
+      "items": [],
+      "note": "No new Venezuela/Latin America items found for the last ~5 hours.",
+      "status": "quiet"
+    },
+    "markets": {
+      "items": [],
+      "note": "Markets closed for the weekend; Friday Nov 27 close already on the trackers board. No new stress moves found.",
+      "status": "quiet"
+    },
+    "nk": {
+      "items": [],
+      "note": "No new North Korea items found for the last ~5 hours.",
+      "status": "quiet"
+    },
+    "pizzint": {
+      "items": [],
+      "note": "Hormuz tracker data not readable this run: transit panel stuck on loading, timers at zero; latest UKMTO digest shown is dated May 26, 2026.",
+      "status": "unreadable"
+    },
+    "russia": {
+      "items": [],
+      "note": "No new US-Russia items found for the last ~5 hours.",
+      "status": "quiet"
+    },
+    "space": {
+      "items": [],
+      "note": "No new space, GPS-jamming or nuclear-safety items found for the last ~5 hours.",
+      "status": "quiet"
+    },
+    "taiwan": {
+      "items": [],
+      "note": "No new Taiwan Strait items found for the last ~5 hours.",
+      "status": "quiet"
+    },
+    "ukraine": {
+      "items": [],
+      "note": "No new US-Ukraine items found for the last ~5 hours.",
+      "status": "quiet"
+    }
+  },
+  "tier": "sweep",
+  "urgent": []
+}

@@ -1,0 +1,48 @@
+{
+  "at": "2026-11-28T22:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT page reads DOUGHCON 5 (lowest readiness); its OSINT feed looked stale (items ~51 days old). Unofficial indicator."
+  },
+  "sections": {
+    "attacks": {
+      "items": [],
+      "note": "No new attack, NTAS bulletin or plot reports dated in the window.",
+      "status": "quiet"
+    },
+    "cyber": {
+      "items": [],
+      "note": "No new significant breach or CISA/FBI advisory dated in the window.",
+      "status": "quiet"
+    },
+    "iran": {
+      "items": [],
+      "note": "No new dated reporting in the last ~90 minutes; search returned only older blockade/Hormuz coverage.",
+      "status": "quiet"
+    },
+    "israel": {
+      "items": [],
+      "note": "No new dated reporting found for the last ~90 minutes.",
+      "status": "quiet"
+    },
+    "outages": {
+      "items": [],
+      "note": "No current outages found.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [],
+      "note": "No new dated reporting found for the last ~90 minutes.",
+      "status": "quiet"
+    },
+    "weather": {
+      "items": [],
+      "note": "No major NWS warnings, M5+ quakes or tsunami warnings surfaced for today; independent meteorologist searches returned nothing live.",
+      "status": "quiet"
+    }
+  },
+  "tier": "pulse",
+  "urgent": []
+}

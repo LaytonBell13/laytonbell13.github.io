@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GhostGrid</title>
+<meta name="description" content="GhostGrid: a live, automated news watch. Every topic stays on the grid.">
+<meta name="theme-color" content="#07090D">
+<meta name="color-scheme" content="dark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta property="og:title" content="GhostGrid">
+<meta property="og:description" content="A live, automated news watch. Every topic stays on the grid.">
+<meta property="og:image" content="icons/icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Tektur:wght@800;900&family=Chakra+Petch:wght@400;500;600&family=Share+Tech+Mono&family=VT323&display=swap">
+<link rel="stylesheet" href="assets/app.css?v=1">
+</head>
+<body>
+<div class="gridfx" aria-hidden="true"></div>
+<div class="wrap">
+  <header>
+    <div class="brand"><img class="brand-icon" src="icons/favicon.svg" alt="" width="40" height="40"><h1 id="title" aria-label="GhostGrid"><span class="w1">Ghost</span><span>/</span><span class="w2">Grid</span></h1></div>
+    <span class="stamp" id="stamp">AWAITING FIRST REPORT</span>
+  </header>
+  <div class="hud"><span aria-hidden="true"><b>●</b> REC</span><span aria-hidden="true">SYS//<i>GHOSTGRID</i></span><span aria-hidden="true">25 CHANNELS</span><span id="hud-agents">AGENTS: CHECKING</span><button type="button" id="sound-btn" aria-pressed="false">ALARM SOUND: OFF</button><button type="button" id="install-btn" hidden>▼ INSTALL APP</button><a href="archive.html" class="hud-link">ARCHIVE ▸</a></div>
+  <div class="ticker" id="ticker" aria-label="Latest headlines"><div class="ticker-track" id="ticker-track"><span>ESTABLISHING UPLINK…</span></div></div>
+  <p class="notice" id="notice" hidden></p>
+
+  <section class="panel brief" id="brief" aria-label="Morning brief">
+    <div class="panel-head"><span class="label">Morning brief</span><span class="panel-meta" id="brief-meta">First brief arrives at 7:44 AM Central.</span></div>
+    <ol id="brief-list"></ol>
+  </section>
+
+  <section class="panel threat" id="threat" aria-label="GhostGrid threat level">
+    <svg class="threat-gauge" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="42" fill="none" stroke="#1C2430" stroke-width="8" stroke-dasharray="198 66" transform="rotate(135 50 50)"/>
+      <circle id="tg-arc" cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="8" stroke-dasharray="0 264" transform="rotate(135 50 50)" style="color:var(--tc,#3FD8E6);filter:drop-shadow(0 0 4px currentColor)"/>
+      <text id="tg-num" x="50" y="56" text-anchor="middle" font-family="VT323, monospace" font-size="30" fill="#D8E1EA">–</text>
+    </svg>
+    <span class="label">GhostGrid threat level</span>
+    <div class="threat-band" id="threat-band">–</div>
+    <div class="threat-why" id="threat-why"></div>
+    <p class="threat-note">GhostGrid's own 0–100 score from DOUGHCON, urgent items, active alerts and market stress. Not an official rating.</p>
+  </section>
+
+  <section class="dc" id="dc" aria-label="DOUGHCON level">
+    <div class="dc-top">
+      <div class="dc-num" id="dc-num"><small>DOUGHCON</small>–</div>
+      <div class="dc-label" id="dc-label"></div>
+    </div>
+    <div class="dc-scale" id="dc-scale" aria-hidden="true"><span data-l="1"></span><span data-l="2"></span><span data-l="3"></span><span data-l="4"></span><span data-l="5"></span></div>
+    <div class="dc-ticks" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+    <p class="dc-note" id="dc-note">Pentagon Pizza Index. Unofficial indicator.</p>
+    <div class="dc-spark" id="dc-spark" hidden><span>7D</span><svg id="dc-spark-svg" viewBox="0 0 200 22" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+  </section>
+
+  <section class="trackers" aria-label="Trackers">
+    <div class="trk doom" id="doom">
+      <span class="label">Doomsday Clock</span>
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" fill="none" stroke="#5A4018" stroke-width="2"/>
+        <g stroke="#8A6A34" stroke-width="2"><line x1="32" y1="5" x2="32" y2="10"/><line x1="59" y1="32" x2="54" y2="32"/><line x1="32" y1="59" x2="32" y2="54"/><line x1="5" y1="32" x2="10" y2="32"/></g>
+        <line id="doom-hour" x1="32" y1="32" x2="32" y2="16" stroke="#FFB547" stroke-width="3" stroke-linecap="round"/>
+        <line id="doom-min" x1="32" y1="32" x2="32" y2="8" stroke="#FFB547" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="32" cy="32" r="2.5" fill="#FFB547"/>
+      </svg>
+      <div class="doom-time" id="doom-time">--<span class="colon">:</span>--<span class="colon">:</span>--</div>
+      <div class="doom-cap" id="doom-cap">Seconds to midnight</div>
+      <div class="trk-sub" id="doom-sub">Bulletin of the Atomic Scientists</div>
+    </div>
+    <div class="trk" id="blk">
+      <span class="label">US blockade of Iran</span>
+      <div class="trk-val" id="blk-val">–</div>
+      <div class="trk-sub" id="blk-sub">Waiting for data.</div>
+    </div>
+    <div class="trk mkt" id="mkt">
+      <div class="mkt-head"><span class="label">US stock market</span><span class="mkt-sess" id="mkt-sess">–</span></div>
+      <div class="mkt-grid" id="mkt-grid"></div>
+      <div class="trk-sub" id="mkt-sub">Waiting for data. Not financial advice.</div>
+    </div>
+  </section>
+
+  <section class="urgent" id="urgent" hidden>
+    <span class="label">Urgent</span>
+    <ul class="items" id="urgent-list"></ul>
+  </section>
+
+  <section class="panel map" id="map" aria-label="Event map">
+    <div class="panel-head"><span class="label">Event map</span><span class="panel-meta" id="map-meta">Pins appear as agents tag locations.</span></div>
+    <div class="map-wrap"><svg id="map-svg" viewBox="0 0 360 180" aria-hidden="true"></svg></div>
+    <ul class="map-list" id="map-list"></ul>
+  </section>
+
+  <section class="panel" id="local" aria-label="Your local weather">
+    <div class="panel-head"><span class="label">Your local weather</span><span class="panel-meta">Optional</span></div>
+    <form class="local-form" id="local-form">
+      <label for="local-input" class="panel-meta" style="width:100%">Enter a US city or ZIP to see active National Weather Service warnings for your area. The place is saved only on this device; your browser looks it up directly with the weather service.</label>
+      <input class="gg-input" id="local-input" autocomplete="postal-code" placeholder="e.g. Chicago, IL or 60601">
+      <button class="gg-btn" type="submit">Track</button><button class="gg-btn ghost" type="button" id="local-gps">Use my location</button>
+      <button class="gg-btn ghost" type="button" id="local-clear" hidden>Clear</button>
+    </form>
+    <div class="local-out" id="local-out"></div>
+    <p class="panel-meta" id="local-status" hidden></p>
+  </section>
+
+  <section class="panel" id="search" aria-label="Search reports">
+    <form class="search-form" id="search-form" role="search">
+      <label for="search-input" class="label" style="width:100%">Search the past 7 days</label>
+      <input class="gg-input" id="search-input" type="search" placeholder="e.g. tanker, Taiwan, CISA">
+    </form>
+    <div class="results" id="search-results" hidden></div>
+  </section>
+
+  <div class="topics" id="topics">
+    <div class="empty" id="empty">The hourly watch posts each report here.</div>
+  </div>
+
+  <section class="history" id="history" hidden>
+    <span class="label">Runs</span>
+    <div class="rail" id="rail" role="tablist"></div>
+  </section>
+
+  <section class="panel" id="health" aria-label="System status">
+    <div class="panel-head"><span class="label">System status</span><span class="panel-meta" id="health-meta"></span></div>
+    <div class="health-grid" id="health-grid"></div>
+    <div id="audit-out" class="panel-meta">Weekly accuracy check: first run Sunday.</div>
+  </section>
+
+  <footer>GhostGrid is an automated news summary, not an official alert service. For emergencies, follow official alerts and local authorities. Seven planet agents each watch their own subjects, hourly, every 2 or 4 hours, or daily, and each topic shows how long ago it was checked; summaries come from news sources and official statements, so follow the links to check them. Market items are not financial advice. The threat level is GhostGrid's own composite, not an official rating. Map pins are approximate. Local warnings come straight from the National Weather Service (weather.gov) and are no substitute for your phone's emergency alerts. Reports older than 7 days are cleared.</footer>
+</div>
+
+
+<script src="assets/app.js?v=1"></script>
+</body>
+</html>
