@@ -1,5 +1,5 @@
 // Builds data/feed.json for the website from the files the agents save.
-// Run by GitHub on every push (see .github/workflows/pages.yml). No dependencies.
+// Run by the Earth agent after it copies new reports in. No dependencies.
 // Usage: node scripts/build-feed.mjs <siteDir>
 import fs from "node:fs";
 import path from "node:path";
