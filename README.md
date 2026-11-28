@@ -2,7 +2,7 @@
 
 GhostGrid is a live, automated news watch with a dark cyberpunk look. Every topic stays on the grid.
 
-Live site: https://laytonbell13.github.io · Archive: https://laytonbell13.github.io/archive.html
+Live site: https://ghostsgrid.net · Archive: https://ghostsgrid.net/archive.html (the old address https://laytonbell13.github.io forwards there)
 
 GhostGrid is an automated news summary, not an official alert service. For emergencies, follow official alerts and local authorities.
 
