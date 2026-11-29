@@ -1,0 +1,63 @@
+{
+  "at": "2026-11-29T00:20:00Z",
+  "checked": 10,
+  "issues": [
+    {
+      "problem": "Adviser statement not in the article; rest supported",
+      "text": "Iran: CENTCOM rejects navy chief's claims; adviser to Supreme Leader says Iran won't reopen strait (Mars)",
+      "url": "https://www.briefs.co/news/u-s-central-command-rebuts-iran-navy-chief-s-claims-on-ship/"
+    },
+    {
+      "problem": "Incident was Nov 26, not Nov 27 (Nov 27 is the article date)",
+      "text": "US disabled Pacific Archer in Gulf of Oman (Mars)",
+      "url": "https://maritime-executive.com/article/us-disables-chinese-owned-bulker-running-the-iran-blockade"
+    },
+    {
+      "problem": "Yunlin was still 'awaiting results' and the page has no warplane/warship figures",
+      "text": "Taiwan local elections results; 33 warplanes, 8 warships (Mars)",
+      "url": "https://focustaiwan.tw/politics/202611285002"
+    },
+    {
+      "problem": "19:11 UTC was the alert time; article says reports began ~18:58 UTC",
+      "text": "Fortnite Downdetector reports from ~19:11 UTC (Mercury)",
+      "url": "https://news.jkn.co.kr/editions/english/post/1130360"
+    },
+    {
+      "problem": "Al Jazeera does not give the 162/141 figures (162 launched is on Kyiv Independent home page; no downed count)",
+      "text": "Russian drones kill 10 civilians; Ukraine Air Force 162 launched, 141 downed (Mars)",
+      "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
+    },
+    {
+      "problem": "Unapproved source: briefs.co (before source rules)",
+      "text": "Iran: CENTCOM rebuts navy chief claims (Mars)",
+      "url": "https://www.briefs.co/news/u-s-central-command-rebuts-iran-navy-chief-s-claims-on-ship/"
+    },
+    {
+      "problem": "Unapproved source: dailybeirut.com (before source rules)",
+      "text": "Iran army chief says Hormuz closed until seven conditions met (Mars)",
+      "url": "https://dailybeirut.com/en/world/iran-army-chief-orders-tighter-strait-of-hormuz-closure/"
+    },
+    {
+      "problem": "Lookalike domain: cbnc.com (not cnbc.com); a conservative outlet, not CNBC (before source rules)",
+      "text": "Iran deputy navy chief says blockade-breaking plans ready (Mars)",
+      "url": "https://cbnc.com/centcom-iran-no-longer-has-a-navy-blockade-threat/"
+    },
+    {
+      "problem": "Unapproved source: news.jkn.co.kr (before source rules)",
+      "text": "World of Warcraft Downdetector reports (Mercury)",
+      "url": "https://news.jkn.co.kr/editions/english/post/1130413"
+    },
+    {
+      "problem": "Unapproved source: news.jkn.co.kr (before source rules)",
+      "text": "Fortnite Downdetector reports (Mercury)",
+      "url": "https://news.jkn.co.kr/editions/english/post/1130360"
+    },
+    {
+      "problem": "Link is not the article: kyivindependent.com home page (before source rules)",
+      "text": "Ukraine drone attack on Moscow Oblast; Rubicon base hit (Mars)",
+      "url": "https://kyivindependent.com/"
+    }
+  ],
+  "ok": 5,
+  "summary": "5 of 10 items fully confirmed (NBC item unreadable: robots-blocked); 5 had a detail the source did not support; source audit: 3 items from unapproved sites (briefs.co, dailybeirut.com, news.jkn.co.kr x2 = 4 items), 1 lookalike domain (cbnc.com), 1 home-page link (kyivindependent.com)"
+}
