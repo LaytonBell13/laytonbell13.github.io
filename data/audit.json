@@ -1,29 +1,24 @@
 {
-  "at": "2026-11-29T00:20:00Z",
+  "at": "2026-11-29T16:25:00Z",
   "checked": 10,
   "issues": [
     {
-      "problem": "Adviser statement not in the article; rest supported",
-      "text": "Iran: CENTCOM rejects navy chief's claims; adviser to Supreme Leader says Iran won't reopen strait (Mars)",
+      "problem": "Adviser's statement is not in the article; the CENTCOM rebuttal and no-toll parts are supported",
+      "text": "Iran: CENTCOM rebuts navy chief claims; adviser to Supreme Leader says Iran won't reopen strait (Mars)",
       "url": "https://www.briefs.co/news/u-s-central-command-rebuts-iran-navy-chief-s-claims-on-ship/"
     },
     {
-      "problem": "Incident was Nov 26, not Nov 27 (Nov 27 is the article date)",
-      "text": "US disabled Pacific Archer in Gulf of Oman (Mars)",
-      "url": "https://maritime-executive.com/article/us-disables-chinese-owned-bulker-running-the-iran-blockade"
+      "problem": "Unverified: nbcnews.com page blocks automated fetching and a search found no matching coverage",
+      "text": "Two Italian technicians killed in Kuwait; Italy and Kuwait blame Iranian drone (Mars)",
+      "url": "https://www.nbcnews.com/world/middle-east/two-italians-killed-attack-kuwait-site-iran-denies-involvement-rcna611491"
     },
     {
-      "problem": "Yunlin was still 'awaiting results' and the page has no warplane/warship figures",
+      "problem": "Yunlin 'flip' overstated: the page says it was a razor-thin DPP lead heading for recounts; the page has no warplane/warship figures",
       "text": "Taiwan local elections results; 33 warplanes, 8 warships (Mars)",
       "url": "https://focustaiwan.tw/politics/202611285002"
     },
     {
-      "problem": "19:11 UTC was the alert time; article says reports began ~18:58 UTC",
-      "text": "Fortnite Downdetector reports from ~19:11 UTC (Mercury)",
-      "url": "https://news.jkn.co.kr/editions/english/post/1130360"
-    },
-    {
-      "problem": "Al Jazeera does not give the 162/141 figures (162 launched is on Kyiv Independent home page; no downed count)",
+      "problem": "The 162/141 Air Force figures are not in the Al Jazeera article; a search also did not confirm them",
       "text": "Russian drones kill 10 civilians; Ukraine Air Force 162 launched, 141 downed (Mars)",
       "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
     },
@@ -38,7 +33,7 @@
       "url": "https://dailybeirut.com/en/world/iran-army-chief-orders-tighter-strait-of-hormuz-closure/"
     },
     {
-      "problem": "Lookalike domain: cbnc.com (not cnbc.com); a conservative outlet, not CNBC (before source rules)",
+      "problem": "Lookalike domain: cbnc.com (not cnbc.com; self-described conservative news site, not CNBC) (before source rules)",
       "text": "Iran deputy navy chief says blockade-breaking plans ready (Mars)",
       "url": "https://cbnc.com/centcom-iran-no-longer-has-a-navy-blockade-threat/"
     },
@@ -58,6 +53,6 @@
       "url": "https://kyivindependent.com/"
     }
   ],
-  "ok": 5,
-  "summary": "5 of 10 items fully confirmed (NBC item unreadable: robots-blocked); 5 had a detail the source did not support; source audit: 3 items from unapproved sites (briefs.co, dailybeirut.com, news.jkn.co.kr x2 = 4 items), 1 lookalike domain (cbnc.com), 1 home-page link (kyivindependent.com)"
+  "ok": 6,
+  "summary": "6 of 10 items confirmed; 3 had a detail the source did not support, 1 could not be read (NBC blocks fetching). Only 11 items were posted in the past 7 days and none were urgent, so 10 of the 11 were checked. Source audit: 4 items from unapproved sites (briefs.co, dailybeirut.com, news.jkn.co.kr x2), 1 lookalike domain (cbnc.com), 1 home-page link (kyivindependent.com); all predate the source rules."
 }
