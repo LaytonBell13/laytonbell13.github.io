@@ -1,0 +1,27 @@
+{
+  "at": "2026-11-29T01:40:00Z",
+  "sections": {
+    "attacks": {
+      "items": [],
+      "note": "No new attack, DHS/FBI alert or disrupted plot dated in the last ~5 hours; searches returned only older bulletins.",
+      "status": "quiet"
+    },
+    "border": {
+      "items": [],
+      "note": "Manual border run (Saturday evening). Nothing new dated in the last 24 hours from CBP, DHS, ICE, TRAC, MPI or the local and Mexico outlets. The latest official data found is DHS/CBP's Nov 16 release on October encounters (lowest start to a fiscal year, per DHS); next CBP monthly update expected mid-December.",
+      "status": "quiet"
+    },
+    "grid": {
+      "items": [],
+      "note": "No new large US outage or infrastructure incident dated in the last ~5 hours (results were about Ukraine's grid, covered by Mars).",
+      "status": "quiet"
+    },
+    "health": {
+      "items": [],
+      "note": "No new CDC HAN, WHO declaration or wide recall dated in the last ~5 hours; results were earlier outbreak and recall updates.",
+      "status": "quiet"
+    }
+  },
+  "tier": "saturn",
+  "urgent": []
+}

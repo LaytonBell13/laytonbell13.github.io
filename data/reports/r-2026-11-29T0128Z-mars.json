@@ -1,0 +1,28 @@
+{
+  "at": "2026-11-29T01:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT page reads DOUGHCON 5, 'lowest state of readiness'; pizzeria data still loading. Unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [],
+      "note": "No new dated reporting from approved sources in the last ~90 minutes; blockade results were older.",
+      "status": "quiet"
+    },
+    "israel": {
+      "items": [],
+      "note": "No new dated reporting from approved sources in the last ~90 minutes; results were from earlier dates.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [],
+      "note": "No new dated reporting from approved sources in the last ~90 minutes; results were from earlier dates.",
+      "status": "quiet"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
