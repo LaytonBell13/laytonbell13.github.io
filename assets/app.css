@@ -297,3 +297,14 @@ a.gg-btn{text-decoration:none;display:inline-block}
 .past-link{align-self:flex-start;font-family:var(--f-mono);font-size:.78rem;letter-spacing:.06em;color:var(--accent);text-decoration:none;border-bottom:1px dashed rgba(63,216,230,.5)}
 .past-link:hover,.past-link:focus-visible{color:var(--volt);border-bottom-color:var(--volt);outline:none}
 .tday{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--volt);padding:14px 0 6px;border-bottom:1px solid var(--line)}
+/* Consent banner + policy pages */
+#gg-consent{position:fixed;left:max(12px,env(safe-area-inset-left,0px));right:max(12px,env(safe-area-inset-right,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:100;max-width:640px;margin:0 auto;padding:14px 16px;background:var(--panel);border:1px solid var(--accent);box-shadow:0 0 22px rgba(63,216,230,.25);display:flex;flex-direction:column;gap:12px;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px))}
+#gg-consent p{margin:0;font-size:.85rem;line-height:1.5}
+#gg-consent a{color:var(--accent)}
+.gg-consent-btns{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.policy h2{font-family:var(--f-disp);font-weight:500;font-size:.9rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:22px 0 6px}
+.policy p,.policy li{font-size:.92rem}
+.policy a{color:var(--accent)}
+.policy ul{padding-left:1.2em;margin:6px 0}
+.foot-links{display:flex;gap:6px 16px;flex-wrap:wrap;margin-top:8px}
+.foot-links a{color:var(--accent);text-decoration:none;border-bottom:1px dashed rgba(63,216,230,.5)}
