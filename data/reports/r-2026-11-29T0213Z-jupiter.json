@@ -1,0 +1,27 @@
+{
+  "at": "2026-11-29T02:13:00Z",
+  "sections": {
+    "china": {
+      "items": [],
+      "note": "Nothing new found in the last ~5 hours; a US tariff proposal on China over industrial overcapacity was reported earlier this week, with no new development verified.",
+      "status": "quiet"
+    },
+    "latam": {
+      "items": [],
+      "note": "Nothing new found in the last ~5 hours.",
+      "status": "quiet"
+    },
+    "russia": {
+      "items": [],
+      "note": "Nothing new found in the last ~5 hours.",
+      "status": "quiet"
+    },
+    "ukraine": {
+      "items": [],
+      "note": "Nothing new found in the last ~5 hours.",
+      "status": "quiet"
+    }
+  },
+  "tier": "jupiter",
+  "urgent": []
+}

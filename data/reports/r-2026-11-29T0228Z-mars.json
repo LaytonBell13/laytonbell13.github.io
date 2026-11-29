@@ -1,0 +1,28 @@
+{
+  "at": "2026-11-29T02:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT page reads DOUGHCON 5, 'lowest state of readiness'; Pentagon-area pizzerias shown closed at capture. Unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [],
+      "note": "No new verifiable reporting from approved sources in the last ~90 minutes; recent Iran/Hormuz items found were on unapproved sites or undated.",
+      "status": "quiet"
+    },
+    "israel": {
+      "items": [],
+      "note": "No new verifiable conflict reporting from approved sources in the last ~90 minutes.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [],
+      "note": "No new verifiable reporting from approved sources in the last ~90 minutes; results were from earlier dates.",
+      "status": "quiet"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
