@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-28T23:38:34Z",
+  "sections": {
+    "weather": {
+      "items": [],
+      "note": "No major NWS warnings, M5+ US quakes or tsunami warnings dated in the window; no live independent meteorologist coverage surfaced.",
+      "status": "quiet"
+    }
+  },
+  "tier": "neptune",
+  "urgent": []
+}

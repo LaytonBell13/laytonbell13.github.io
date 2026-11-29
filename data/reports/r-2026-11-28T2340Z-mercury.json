@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-28T23:40:00Z",
+  "sections": {
+    "cyber": {
+      "items": [],
+      "note": "No new significant breach or CISA/FBI advisory dated in the last ~2.5 hours.",
+      "status": "quiet"
+    },
+    "outages": {
+      "items": [],
+      "note": "No current outages found.",
+      "status": "quiet"
+    }
+  },
+  "tier": "mercury",
+  "urgent": []
+}
