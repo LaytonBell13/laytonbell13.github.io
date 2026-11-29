@@ -64,3 +64,25 @@ for (const [d, list] of Object.entries(days)) {
 index.sort((a, b) => b.day.localeCompare(a.day));
 fs.writeFileSync(path.join(archDir, "index.json"), JSON.stringify({ generated: feed.generated, days: index }));
 console.log(`archive: ${all.length} reports over ${index.length} days`);
+
+// Per-topic archive: every item ever reported for a topic, newest first (data/archive/topic/<key>.json).
+const TOPIC_KEYS = ["iran","nk","russia","ukraine","ukrwar","china","taiwan","israel","indpak","latam","global","attacks","cyber","outages","weather","grid","health","border","markets","predict","flights","space","pizzint","ufo","media"];
+const topicDir = path.join(archDir, "topic");
+fs.mkdirSync(topicDir, { recursive: true });
+const byTopic = Object.fromEntries(TOPIC_KEYS.map(k => [k, []]));
+const seenItem = new Set();
+for (const r of all.slice().sort((a, b) => String(b.at).localeCompare(String(a.at)))) {
+  for (const [k, sec] of Object.entries(r.sections || {})) {
+    if (!/^[a-z0-9_-]+$/.test(k) || !sec || !Array.isArray(sec.items)) continue;
+    for (const it of sec.items) {
+      const id = k + "|" + (it.url || "") + "|" + String(it.text || "").slice(0, 60);
+      if (seenItem.has(id)) continue;
+      seenItem.add(id);
+      (byTopic[k] ||= []).push(Object.assign({ at: r.at }, it));
+    }
+  }
+}
+for (const [k, items] of Object.entries(byTopic)) {
+  fs.writeFileSync(path.join(topicDir, k + ".json"), JSON.stringify({ topic: k, count: items.length, items }));
+}
+console.log(`topic archive: ${Object.values(byTopic).reduce((a, l) => a + l.length, 0)} items in ${Object.keys(byTopic).length} topics`);

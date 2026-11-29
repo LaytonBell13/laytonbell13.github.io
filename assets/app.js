@@ -107,6 +107,7 @@ function render(){
     const body=el("div","t-body");
     if(items.length){const l=el("ul","items");l.append(...items.map(itemNode));body.append(l)}
     if(s.note||!items.length)body.append(el("p","quiet-note",s.note||(st==="quiet"?"Nothing new in this window.":"No data for this section.")));
+    if(!items.length){const pl=el("a","past-link","No new updates. See past stories ▸");pl.href="archive.html?topic="+encodeURIComponent(k);body.append(pl)}
     if(k==="pizzint")body.append(hormuzLinks());
     if(!v.single)body.append(timelineNode(k));
     det.append(body);

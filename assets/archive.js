@@ -67,5 +67,39 @@ function renderDay(){
 }
 function route(){const d=location.hash.slice(1);if(/^\d{4}-\d{2}-\d{2}$/.test(d))showDay(d)}
 window.addEventListener("hashchange",route);
-let t=null;$("q").addEventListener("input",()=>{clearTimeout(t);t=setTimeout(renderDay,150)});
-loadIndex();
+var t=null;if(!TOPIC_Q())$("q").addEventListener("input",()=>{clearTimeout(t);t=setTimeout(renderDay,150)});
+function TOPIC_Q(){return new URLSearchParams(location.search).get("topic")}
+
+/* Topic view: archive.html?topic=<key> lists every item ever reported for that topic, newest first. */
+const TOPIC=new URLSearchParams(location.search).get("topic");
+const TOPIC_NAME=(SECTIONS.find(x=>x[0]===TOPIC)||[])[1];
+async function loadTopic(){
+  document.title="GhostGrid Archive · "+TOPIC_NAME;
+  $("stamp").textContent="TOPIC ARCHIVE";
+  $("months").hidden=true;
+  $("day-title").textContent=TOPIC_NAME+" · loading…";
+  const back=el("a","gg-btn ghost","All days ▸");back.href="archive.html";$("search").append(back);
+  try{
+    const r=await fetch("data/archive/topic/"+TOPIC+".json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;
+    const j=await r.json();TOPIC_ITEMS=j.items||[];
+    $("day-title").textContent=TOPIC_NAME+" · "+TOPIC_ITEMS.length+" stories";
+    $("q").hidden=false;renderTopic();
+  }catch(e){$("day-title").textContent=TOPIC_NAME+" · couldn't load. Try again in a minute."}
+}
+let TOPIC_ITEMS=[];
+function renderTopic(){
+  const q=$("q").value.trim().toLowerCase();
+  const rows=TOPIC_ITEMS.filter(it=>!q||((it.text||"")+" "+(it.source||"")+" "+(it.place||"")).toLowerCase().includes(q));
+  const out=[];let day=null;let ul=null;
+  rows.forEach(it=>{
+    const d=new Date(it.at).toLocaleDateString([],{weekday:"long",month:"long",day:"numeric",year:"numeric"});
+    if(d!==day){day=d;out.push(el("div","tday",d));ul=el("ul","items");out.push(ul)}
+    ul.append(itemNode(it,it.at));
+  });
+  if(!rows.length)out.push(el("p","quiet-note",q?"No matches.":"No stories saved for this topic yet. New ones appear here as they are reported."));
+  $("topics").hidden=false;$("topics").replaceChildren(...out);
+}
+if(TOPIC&&TOPIC_NAME){
+  $("q").addEventListener("input",()=>{clearTimeout(t);t=setTimeout(renderTopic,150)});
+  loadTopic();
+}else loadIndex();
