@@ -241,6 +241,9 @@ function renderDcSpark(){
   svg.append(sv("polyline",{points:p.map(q=>q.join(",")).join(" "),fill:"none",stroke:"var(--lv)","stroke-width":"1.6","vector-effect":"non-scaling-stroke"}));
 }
 
+// Country fallback: when an item has a place but no coordinates, pin the country's approximate centre.
+const COUNTRY_PINS=[["united states|usa|u.s.|america|washington|texas|california|florida|new york|pentagon",39,-98],["iran|tehran|hormuz",32,53],["israel|gaza|tel aviv|jerusalem",31.5,34.9],["lebanon|beirut",33.9,35.9],["syria|damascus",35,38],["iraq|baghdad",33,44],["yemen|red sea",15.5,48],["saudi",24,45],["qatar",25.3,51.2],["uae|emirates|dubai",24,54],["turkey|turkiye",39,35],["egypt|cairo",26.8,30.8],["ukraine|kyiv|kiev",49,32],["russia|moscow|kremlin",61,90],["belarus",53.7,28],["poland",52,19],["germany|berlin",51,10],["france|paris",46.6,2.4],["united kingdom|britain|uk|england|london",54,-2],["italy|rome",42.8,12.5],["spain|madrid",40,-4],["china|beijing",35,103],["taiwan|taipei",23.7,121],["japan|tokyo",36,138],["south korea|seoul",36.5,127.9],["north korea|pyongyang",40,127],["india|new delhi",22,79],["pakistan|islamabad",30,70],["afghanistan|kabul",33.9,66],["bangladesh",23.7,90.4],["philippines|manila",12.9,122],["vietnam",16,108],["indonesia",-2,118],["australia",-25,134],["venezuela|caracas",7,-66],["colombia",4.6,-74],["cuba|havana",21.6,-79],["mexico",23.6,-102.5],["canada|ottawa",56,-96],["brazil",-10,-52],["argentina",-34,-64],["panama",8.5,-80],["haiti",19,-72.4],["nigeria",9,8],["sudan|khartoum",15.6,30],["ethiopia",9,40],["somalia",5.2,46],["south africa",-29,24],["congo",-2.9,23.7]];
+function countryPin(place){const p=String(place||"").toLowerCase();if(!p)return null;for(const [names,la,lo] of COUNTRY_PINS)for(const n of names.split("|")){if(new RegExp("(^|[^a-z])"+n.replace(/\./g,"\\.")+"([^a-z]|$)").test(p))return [la,lo]}return null}
 function renderMap(v){
   const svg=$("map-svg");svg.replaceChildren();
   const g=sv("g",{stroke:"rgba(63,216,230,.14)","stroke-width":".4",fill:"none"});
@@ -253,7 +256,7 @@ function renderMap(v){
     const t=sv("text",{x:lo+180,y:90-la,"text-anchor":"middle","font-family":"Share Tech Mono, monospace","font-size":"6",fill:"rgba(107,122,140,.7)","letter-spacing":"1"});t.textContent=n;svg.append(t);
   });
   const pins=[];
-  const add=(it,topic,urgent)=>{const la=Number(it.lat),lo=Number(it.lon);if(!isFinite(la)||!isFinite(lo)||Math.abs(la)>90||Math.abs(lo)>180)return;pins.push({la,lo,topic,urgent,place:it.place||"",text:it.text||""})};
+  const add=(it,topic,urgent)=>{let la=Number(it.lat),lo=Number(it.lon),approx=false;if(it.lat==null||it.lon==null||!isFinite(la)||!isFinite(lo)||Math.abs(la)>90||Math.abs(lo)>180){const c=countryPin(it.place);if(!c)return;la=c[0];lo=c[1];approx=true}pins.push({la,lo,topic,urgent,place:it.place||"",text:it.text||"",approx})};
   v.urgent.forEach(it=>add(it,"Urgent",true));
   SECTIONS.forEach(([k,name])=>{const e=v.sec(k);if(e&&Array.isArray(e.s.items))e.s.items.forEach(it=>add(it,name,e.s.status==="alert"))});
   const list=$("map-list");list.replaceChildren();
@@ -262,7 +265,7 @@ function renderMap(v){
     svg.append(sv("circle",{cx:x,cy:y,r:"3",fill:"none",stroke:c,"stroke-width":".8",class:"pin-ring"}));
     svg.append(sv("circle",{cx:x,cy:y,r:"1.8",fill:c}));
     const t=sv("text",{x:x+3.5,y:y-2.5,"font-family":"Share Tech Mono, monospace","font-size":"5.5",fill:"#F5E642"});t.textContent=String(i+1);svg.append(t);
-    const li=el("li");li.append(el("b",null,"["+(i+1)+"]"),document.createTextNode((p.place?p.place+" — ":"")+p.topic+": "+p.text));list.append(li);
+    const li=el("li");li.append(el("b",null,"["+(i+1)+"]"),document.createTextNode((p.place?p.place+(p.approx?" (approx.) ":"")+" — ":"")+p.topic+": "+p.text));list.append(li);
   });
   $("map-meta").textContent=pins.length?pins.length+" located event"+(pins.length>1?"s":""):"Pins appear as agents tag locations.";
 }
