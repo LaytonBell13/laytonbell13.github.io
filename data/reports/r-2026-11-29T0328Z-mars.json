@@ -1,0 +1,53 @@
+{
+  "at": "2026-11-29T03:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT page reads DOUGHCON 5, 'lowest state of readiness'. Unofficial indicator."
+  },
+  "sections": {
+    "flights": {
+      "items": [],
+      "note": "No new military air or naval movement reports found for the last ~5 hours; latest USNI fleet tracker seen is Nov. 16.",
+      "status": "quiet"
+    },
+    "indpak": {
+      "items": [],
+      "note": "No new India-Pakistan items found for the last ~5 hours.",
+      "status": "quiet"
+    },
+    "iran": {
+      "items": [],
+      "note": "No new dated reporting from approved sources in the last ~90 minutes; blockade/Hormuz results were older.",
+      "status": "quiet"
+    },
+    "israel": {
+      "items": [],
+      "note": "No new dated reporting from approved sources in the last ~90 minutes; results were from 2024.",
+      "status": "quiet"
+    },
+    "nk": {
+      "items": [],
+      "note": "No new North Korea launches or developments found for the last ~5 hours; latest items seen are from early November.",
+      "status": "quiet"
+    },
+    "pizzint": {
+      "items": [],
+      "note": "No new Hormuz shipping warnings or transit news",
+      "status": "quiet"
+    },
+    "taiwan": {
+      "items": [],
+      "note": "No new Taiwan Strait items found for the last ~5 hours.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [],
+      "note": "No new dated reporting from approved sources in the last ~90 minutes; results were from earlier years.",
+      "status": "quiet"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
