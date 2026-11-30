@@ -1,0 +1,27 @@
+{
+  "at": "2026-11-30T12:43:00Z",
+  "sections": {
+    "attacks": {
+      "items": [],
+      "note": "No new attack, DHS/FBI alert or disrupted plot dated in the last ~5 hours; searches returned only earlier plot cases.",
+      "status": "quiet"
+    },
+    "border": {
+      "items": [],
+      "note": "Morning run. Nothing dated within the last 24 hours found from CBP, DHS, ICE, TRAC, MPI, Border Report, Texas Tribune or the local and Mexico outlets; results were earlier court rulings and enforcement coverage. Latest official data remains DHS/CBP's Nov 16 October-encounters release; next CBP monthly update expected mid-December.",
+      "status": "quiet"
+    },
+    "grid": {
+      "items": [],
+      "note": "No new large US outage or infrastructure incident dated in the last ~5 hours; results were earlier outages.",
+      "status": "quiet"
+    },
+    "health": {
+      "items": [],
+      "note": "No new CDC HAN, WHO declaration or wide recall dated in the last ~5 hours; results were earlier outbreak updates.",
+      "status": "quiet"
+    }
+  },
+  "tier": "saturn",
+  "urgent": []
+}
