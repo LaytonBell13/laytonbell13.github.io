@@ -1,0 +1,28 @@
+{
+  "at": "2026-11-30T16:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, 'lowest state of readiness' (unofficial indicator)."
+  },
+  "sections": {
+    "iran": {
+      "items": [],
+      "note": "Nothing new in the last ~90 minutes from approved sources; blockade/Hormuz results were from earlier dates.",
+      "status": "quiet"
+    },
+    "israel": {
+      "items": [],
+      "note": "Nothing new in the last ~90 minutes from approved sources; results were undated or from earlier dates.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [],
+      "note": "Nothing new in the last ~90 minutes from approved sources; results were undated or from earlier dates.",
+      "status": "quiet"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
