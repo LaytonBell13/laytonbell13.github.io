@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-29T23:08:00Z",
+  "sections": {
+    "outages": {
+      "items": [],
+      "note": "No current outages found; coverage in results was undated or older.",
+      "status": "quiet"
+    }
+  },
+  "tier": "mercury",
+  "urgent": []
+}
