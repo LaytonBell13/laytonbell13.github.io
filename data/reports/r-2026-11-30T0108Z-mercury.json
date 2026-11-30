@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-30T01:08:00Z",
+  "sections": {
+    "cyber": {
+      "items": [],
+      "note": "Nothing new dated within the last ~12 hours confirmed from approved sources; results were earlier advisories and breaches.",
+      "status": "quiet"
+    },
+    "media": {
+      "items": [],
+      "note": "No dated items from approved outlets confirmed within the last ~12 hours; results were undated or older.",
+      "status": "quiet"
+    },
+    "outages": {
+      "items": [],
+      "note": "No current outages found; coverage in results was undated or older.",
+      "status": "quiet"
+    }
+  },
+  "tier": "mercury",
+  "urgent": []
+}
