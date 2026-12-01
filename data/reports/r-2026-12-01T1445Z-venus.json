@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-01T14:45:00Z",
+  "sections": {
+    "markets": {
+      "items": [],
+      "note": "No dated Dec 1 market reports from approved outlets found; searches returned older items. Last confirmed close (Nov 27): Nasdaq 24,129.50, S&P 500 7,297.49, Dow 50,774.94, Russell 2000 2,750.30.",
+      "status": "quiet"
+    }
+  },
+  "tier": "venus",
+  "urgent": []
+}
