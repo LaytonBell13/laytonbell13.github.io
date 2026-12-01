@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-01T19:09:00Z",
+  "sections": {
+    "outages": {
+      "items": [],
+      "note": "No current outages found; coverage in results was undated or older. Unapproved source ibtimes.com.au excluded.",
+      "status": "quiet"
+    }
+  },
+  "tier": "mercury",
+  "urgent": []
+}
