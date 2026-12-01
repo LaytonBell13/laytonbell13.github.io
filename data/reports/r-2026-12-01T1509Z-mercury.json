@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-01T15:09:00Z",
+  "sections": {
+    "cyber": {
+      "items": [],
+      "note": "No new significant US cyberattack or CISA/FBI advisory dated in the last ~12 hours found; results were earlier advisories and breaches.",
+      "status": "quiet"
+    },
+    "media": {
+      "items": [],
+      "note": "No major entertainment or platform news dated in the last ~12 hours found from approved sources; results were undated or older.",
+      "status": "quiet"
+    },
+    "outages": {
+      "items": [],
+      "note": "No current outages found from approved sources; results were undated, older, or from unapproved sites.",
+      "status": "quiet"
+    }
+  },
+  "tier": "mercury",
+  "urgent": []
+}
