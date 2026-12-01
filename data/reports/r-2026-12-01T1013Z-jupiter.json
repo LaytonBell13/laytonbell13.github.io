@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-01T10:13:00Z",
+  "sections": {
+    "china": {
+      "items": [],
+      "note": "No new dated US–China items found in the last ~5 hours.",
+      "status": "quiet"
+    },
+    "global": {
+      "items": [],
+      "note": "No new dated allied-relations, tariff, UN or polling items from the last 24 hours found in search results.",
+      "status": "quiet"
+    },
+    "latam": {
+      "items": [],
+      "note": "No new dated Venezuela/Latin America items found in the last ~5 hours.",
+      "status": "quiet"
+    },
+    "russia": {
+      "items": [],
+      "note": "No new dated US–Russia items found in the last ~5 hours.",
+      "status": "quiet"
+    },
+    "ukraine": {
+      "items": [],
+      "note": "No new dated US–Ukraine items found in the last ~5 hours.",
+      "status": "quiet"
+    }
+  },
+  "tier": "jupiter",
+  "urgent": []
+}
