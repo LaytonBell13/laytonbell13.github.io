@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-01T22:13:00Z",
+  "sections": {
+    "china": {
+      "items": [],
+      "note": "No new dated US–China items found in the last ~5 hours.",
+      "status": "quiet"
+    },
+    "latam": {
+      "items": [],
+      "note": "No new dated Venezuela/Latin America items found in the last ~5 hours.",
+      "status": "quiet"
+    },
+    "russia": {
+      "items": [],
+      "note": "No new dated US–Russia items found in the last ~5 hours.",
+      "status": "quiet"
+    },
+    "ukraine": {
+      "items": [],
+      "note": "No new dated US–Ukraine items found in the last ~5 hours.",
+      "status": "quiet"
+    }
+  },
+  "tier": "jupiter",
+  "urgent": []
+}
