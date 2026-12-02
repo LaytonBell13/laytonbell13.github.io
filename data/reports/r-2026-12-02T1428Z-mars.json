@@ -1,0 +1,109 @@
+{
+  "at": "2026-12-02T14:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [
+        {
+          "lat": 26.6,
+          "lon": 56.3,
+          "place": "Strait of Hormuz",
+          "source": "Al Jazeera",
+          "text": "Trump said the US is no longer seeking an agreement with Iran, and Iran's parliament speaker Mohammad Bagher Ghalibaf threatened Gulf oil exports, including ships, docks or pipelines, unless the US ends its naval blockade.",
+          "time": "2026-12-02T04:44Z",
+          "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+        },
+        {
+          "flag": "Single source",
+          "source": "The Times of Israel",
+          "text": "Secretary of State Marco Rubio said in Brussels that the president sees no need for military action against Iran at this point, citing the blockade's economic pressure.",
+          "time": "2026-12-02T11:26Z",
+          "url": "https://www.timesofisrael.com/liveblog_entry/rubio-trump-sees-no-reason-to-attack-iran-right-now/"
+        },
+        {
+          "flag": "Unverified claim",
+          "lat": 26.6,
+          "lon": 56.3,
+          "place": "Strait of Hormuz",
+          "source": "CBS News",
+          "text": "Iran's Revolutionary Guard claimed three more tankers hit sea mines in the Strait of Hormuz; independent maritime agencies had not confirmed it.",
+          "time": "2026-12-01",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/"
+        }
+      ],
+      "note": "Catch-up since Dec 1: Trump says no deal is sought; Iran threatens Gulf oil exports.",
+      "status": "new"
+    },
+    "israel": {
+      "items": [
+        {
+          "lat": 32,
+          "lon": 35.3,
+          "place": "Northern West Bank",
+          "source": "The Times of Israel",
+          "text": "Israeli forces raided six settler outposts in the northern West Bank and arrested 13 people after overnight attacks on Christian places of worship.",
+          "time": "2026-12-02T09:21Z",
+          "url": "https://www.timesofisrael.com/in-crackdown-on-settler-violence-forces-raid-6-west-bank-outposts-arrest-13/"
+        },
+        {
+          "lat": 33.3,
+          "lon": 35.4,
+          "place": "Southern Lebanon",
+          "source": "CBS News",
+          "text": "The UN human rights office reported that Israel committed war crimes and possibly crimes against humanity in Lebanon, and that Hezbollah's indiscriminate attacks on northern Israel were war crimes; Israel's Foreign Ministry rejected the report as biased and false.",
+          "time": "2026-12-01",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/"
+        },
+        {
+          "lat": 33.9,
+          "lon": 35.5,
+          "place": "Beirut",
+          "source": "Al Jazeera",
+          "text": "Hezbollah supporters protested in Beirut after Lebanon's cabinet referred a case over seized Hezbollah explosives to the country's top state-security court.",
+          "time": "2026-12-02",
+          "url": "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council"
+        },
+        {
+          "flag": "Single source",
+          "source": "CBS News",
+          "text": "Military sources told AFP a Houthi missile attack near the Saudi border killed 60 Yemeni government soldiers and wounded more than 150.",
+          "time": "2026-12-01",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/"
+        }
+      ],
+      "note": "West Bank outpost raids; UN report on Lebanon; Houthi attack on Yemeni troops reported.",
+      "status": "new"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "lat": 50,
+          "lon": 36.2,
+          "place": "Kharkiv",
+          "source": "Kyiv Independent",
+          "text": "A Russian strike on a bus station in central Kharkiv this morning killed at least six people and injured about a dozen or more, Ukrainian officials said.",
+          "time": "2026-12-02T09:50Z",
+          "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/"
+        },
+        {
+          "lat": 50.8,
+          "lon": 4.4,
+          "place": "Brussels",
+          "source": "Al Jazeera",
+          "text": "Rubio warned at a NATO ministers' meeting that the war could spread to other countries; Poland's foreign minister said a proposal to shoot down Russian missiles over Ukraine should be studied, but most ministers showed little enthusiasm.",
+          "time": "2026-12-02T12:17Z",
+          "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats"
+        }
+      ],
+      "note": "Deadly strike on a Kharkiv bus station; Rubio warns the war could spread.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
