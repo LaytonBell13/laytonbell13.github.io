@@ -1,0 +1,64 @@
+{
+  "at": "2026-12-02T15:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "flights": {
+      "items": [],
+      "note": "No new dated military air or naval movement reports found.",
+      "status": "quiet"
+    },
+    "indpak": {
+      "items": [],
+      "note": "No new India–Pakistan items found.",
+      "status": "quiet"
+    },
+    "iran": {
+      "items": [],
+      "note": "No new US–Iran developments from approved sources since the last report.",
+      "status": "quiet"
+    },
+    "israel": {
+      "items": [],
+      "note": "No new Israel/Gaza/Lebanon developments confirmed from approved sources since the last report.",
+      "status": "quiet"
+    },
+    "nk": {
+      "items": [],
+      "note": "No new North Korea launches or developments found.",
+      "status": "quiet"
+    },
+    "pizzint": {
+      "items": [],
+      "note": "No new Hormuz shipping warnings or transit news",
+      "status": "quiet"
+    },
+    "taiwan": {
+      "items": [],
+      "note": "No new dated Taiwan Strait items found.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Claim by a party to the conflict",
+          "lat": 53.2,
+          "lon": 34.4,
+          "place": "Bryansk region",
+          "source": "Al Jazeera",
+          "text": "Russia's Defence Ministry said it shot down more than 850 drones in a large Ukrainian attack overnight; a Russian governor said a drone strike on a civilian vehicle in the Bryansk region killed three people.",
+          "time": "2026-12-02T09:08Z",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+        }
+      ],
+      "note": "Russia claims it downed more than 850 Ukrainian drones overnight.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
