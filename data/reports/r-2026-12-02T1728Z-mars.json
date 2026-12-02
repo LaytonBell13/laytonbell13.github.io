@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-02T17:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [],
+      "note": "No new US–Iran developments confirmed from approved sources since the last report.",
+      "status": "quiet"
+    },
+    "israel": {
+      "items": [],
+      "note": "No new Israel/Gaza/Lebanon developments confirmed from approved sources since the last report.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 50.5,
+          "lon": 30.5,
+          "place": "Kyiv",
+          "source": "Ukrinform",
+          "text": "UPDATE: President Zelensky said Russian drone attacks on Kyiv today killed eight people and injured dozens, hitting the historic center near the National Opera, homes and energy sites and damaging the German Embassy.",
+          "time": "2026-12-02T16:16Z",
+          "url": "https://www.ukrinform.net/rubric-ato/4191006-death-toll-in-kyiv-rises-to-eight-as-russian-strikes-hit-city-center-residential-buildings-energy-infrastructure.html"
+        }
+      ],
+      "note": "Zelensky says Russian strikes on Kyiv today killed eight and damaged the German Embassy.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
