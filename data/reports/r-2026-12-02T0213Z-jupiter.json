@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-02T02:13:00Z",
+  "sections": {
+    "china": {
+      "items": [],
+      "note": "No new US–China developments found in the last ~5 hours.",
+      "status": "quiet"
+    },
+    "latam": {
+      "items": [],
+      "note": "No new Venezuela/Latin America developments found in the last ~5 hours.",
+      "status": "quiet"
+    },
+    "russia": {
+      "items": [],
+      "note": "No new US–Russia developments found in the last ~5 hours.",
+      "status": "quiet"
+    },
+    "ukraine": {
+      "items": [],
+      "note": "No new US–Ukraine developments found in the last ~5 hours.",
+      "status": "quiet"
+    }
+  },
+  "tier": "jupiter",
+  "urgent": []
+}
