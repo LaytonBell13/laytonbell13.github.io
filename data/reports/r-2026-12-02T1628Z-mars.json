@@ -1,0 +1,89 @@
+{
+  "at": "2026-12-02T16:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [
+        {
+          "lat": 26.6,
+          "lon": 56.3,
+          "place": "Strait of Hormuz",
+          "source": "The Times of Israel",
+          "text": "UKMTO reported an unidentified projectile struck an LNG tanker sailing outbound through the Strait of Hormuz, with the crew safe; India's shipping minister named it as the Liberian-flagged MT Glasgow.",
+          "time": "2026-12-02T14:05Z",
+          "url": "https://www.timesofisrael.com/liveblog_entry/lng-tanker-said-hit-by-projectile-in-strait-of-hormuz/"
+        },
+        {
+          "source": "The Times of Israel",
+          "text": "The US Treasury proposed cutting the UAE branches of Pakistan's United Bank Limited off from US dollar access, alleging they helped move money for Iranian sanctions evasion, and sanctioned one bank employee.",
+          "time": "2026-12-02T15:40Z",
+          "url": "https://www.timesofisrael.com/liveblog_entry/us-treasury-moves-to-block-uae-branches-of-pakistans-united-bank-limited-over-iran-transactions/"
+        },
+        {
+          "flag": "Unverified, single source",
+          "source": "The Times of Israel",
+          "text": "The Wall Street Journal, citing a Western official, reported that Russian experts are helping Iran develop components for intercontinental ballistic missiles; this has not been independently confirmed.",
+          "time": "2026-12-02T10:31Z",
+          "url": "https://www.timesofisrael.com/russia-said-assisting-iran-with-technologies-for-intercontinental-ballistic-missiles/"
+        },
+        {
+          "flag": "Single source",
+          "source": "Dawn",
+          "text": "Iran's armed forces chief of staff threatened to hit regional energy infrastructure, including oil terminals, if Iran's own energy facilities are attacked.",
+          "time": "2026-12-02T12:08Z",
+          "url": "https://www.dawn.com/live/iran-israel-war"
+        }
+      ],
+      "note": "LNG tanker hit in Hormuz; new Treasury action; report of Russian missile help to Iran.",
+      "status": "new"
+    },
+    "israel": {
+      "items": [
+        {
+          "lat": 33.9,
+          "lon": 35.5,
+          "place": "Beirut",
+          "source": "The Times of Israel",
+          "text": "Lebanon extradited Bassam Hassan, a former senior adviser to Bashar al-Assad, to France, which wants him over alleged involvement in the 2013 sarin attacks near Damascus, sources told Reuters.",
+          "time": "2026-12-02T15:45Z",
+          "url": "https://www.timesofisrael.com/liveblog_entry/lebanon-extradites-former-assad-adviser-to-france-over-2013-sarin-attacks-sources-say/"
+        },
+        {
+          "flag": "Claim by a party to the conflict",
+          "lat": 15.4,
+          "lon": 44.2,
+          "place": "Sanaa",
+          "source": "Dawn",
+          "text": "Houthi media reported Saudi strikes on several Yemeni cities; the Saudi-led coalition had not confirmed them.",
+          "time": "2026-12-02T04:54Z",
+          "url": "https://www.dawn.com/live/iran-israel-war"
+        }
+      ],
+      "note": "Lebanon sends a former Assad adviser to France; Houthi media report Saudi strikes.",
+      "status": "new"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Claim by a party to the conflict",
+          "lat": 50.5,
+          "lon": 30.5,
+          "place": "Kyiv",
+          "source": "Kyiv Independent",
+          "text": "Russian attacks killed 10 people and injured at least 107 across Ukraine over the past day, including in the Dec. 1 daytime strike on Kyiv, according to Ukrainian officials.",
+          "time": "2026-12-02T10:28Z",
+          "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-107-across-ukraine-over-past-day-as-massive-daytime-attack-hit-kyiv/"
+        }
+      ],
+      "note": "Daily toll: 10 killed and at least 107 injured across Ukraine.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
