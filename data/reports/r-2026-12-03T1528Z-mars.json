@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-03T15:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "flights": {
+      "items": [],
+      "note": "No new military air or naval movement reports found.",
+      "status": "quiet"
+    },
+    "indpak": {
+      "items": [],
+      "note": "No new India–Pakistan items found.",
+      "status": "quiet"
+    },
+    "iran": {
+      "items": [
+        {
+          "source": "Dawn",
+          "text": "President Trump called false a Washington Post report that he has been asking about replacements for Defense Secretary Pete Hegseth, who faces mounting criticism over the Iran war, and said he is very happy with Hegseth's work.",
+          "time": "2026-12-03T15:04Z",
+          "url": "https://www.dawn.com/news/2048790/trump-denies-report-claiming-he-is-planning-to-sack-pentagon-chief-hegseth"
+        }
+      ],
+      "note": "Trump denies a report that he is weighing replacements for Defense Secretary Hegseth.",
+      "status": "new"
+    },
+    "israel": {
+      "items": [],
+      "note": "No new Israel/Gaza/Lebanon/Yemen developments found since the last reports.",
+      "status": "quiet"
+    },
+    "nk": {
+      "items": [],
+      "note": "No new North Korea security developments found in the past few hours.",
+      "status": "quiet"
+    },
+    "pizzint": {
+      "items": [],
+      "note": "No new Hormuz shipping warnings or transit news",
+      "status": "quiet"
+    },
+    "taiwan": {
+      "items": [],
+      "note": "No new Taiwan Strait developments found.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [],
+      "note": "No new Ukraine war developments found since the last report.",
+      "status": "quiet"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
