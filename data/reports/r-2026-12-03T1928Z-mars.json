@@ -1,0 +1,75 @@
+{
+  "at": "2026-12-03T19:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "flights": {
+      "items": [],
+      "note": "No new military air or naval movement reports found.",
+      "status": "quiet"
+    },
+    "indpak": {
+      "items": [],
+      "note": "No new India–Pakistan items found.",
+      "status": "quiet"
+    },
+    "iran": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 24.5,
+          "lon": 58.5,
+          "place": "Gulf of Oman",
+          "source": "CBS News",
+          "text": "UPDATE: CENTCOM says the US blockade of Iranian shipping has now redirected 163 commercial vessels, CBS News reports.",
+          "time": "2026-12-03",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+        }
+      ],
+      "note": "CENTCOM's redirected-vessel count under the blockade is reported at 163.",
+      "status": "new"
+    },
+    "israel": {
+      "items": [
+        {
+          "flag": "Claim by a party to the conflict",
+          "lat": 17.5,
+          "lon": 43,
+          "place": "Saudi–Yemen border",
+          "source": "The Times of Israel",
+          "text": "The Houthis say they targeted a Saudi military camp near the Yemen border housing Syrian troops and that Syrians were among the dead; Syria says four of its officers were killed during a training exercise in Saudi Arabia. The Houthi account is not independently confirmed.",
+          "time": "2026-12-03T16:53Z",
+          "url": "https://www.timesofisrael.com/liveblog_entry/houthis-claim-attack-that-killed-syrian-officers-at-saudi-military-camp/"
+        }
+      ],
+      "note": "Houthis claim a strike on a Saudi camp housing Syrian troops; Syria says its officers died in training.",
+      "status": "new"
+    },
+    "nk": {
+      "items": [],
+      "note": "No new North Korea security developments found in the past few hours.",
+      "status": "quiet"
+    },
+    "pizzint": {
+      "items": [],
+      "note": "No new Hormuz shipping warnings or transit news",
+      "status": "quiet"
+    },
+    "taiwan": {
+      "items": [],
+      "note": "No new Taiwan Strait developments found.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [],
+      "note": "No new Ukraine war developments found since the last reports.",
+      "status": "quiet"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
