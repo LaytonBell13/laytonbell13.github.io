@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-03T17:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [
+        {
+          "flag": "Single source",
+          "source": "Al Jazeera",
+          "text": "President Trump said the US is hitting Iran hard through what he called the best blockade in naval history, without using major force.",
+          "time": "2026-12-03",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+        }
+      ],
+      "note": "Trump praises the blockade and says major force is not being used.",
+      "status": "new"
+    },
+    "israel": {
+      "items": [],
+      "note": "No new Israel/Gaza/Lebanon/Yemen developments confirmed since the last reports.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 52.5,
+          "lon": 13.4,
+          "place": "Berlin",
+          "source": "Kyiv Independent",
+          "text": "UPDATE: German Defense Minister Boris Pistorius, speaking partly in Russian to address President Putin, called the Dec. 2 drone incident that damaged Germany's Kyiv embassy dangerous, provocative and unacceptable.",
+          "time": "2026-12-03T16:47Z",
+          "url": "https://kyivindependent.com/provocative-german-defense-minister-rebukes-putin-in-russian-over-damaged-kyiv-embassy/"
+        }
+      ],
+      "note": "Germany's defense minister rebukes Putin over the damaged Kyiv embassy.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
