@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-03T16:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [
+        {
+          "flag": "Unverified",
+          "lat": 26.6,
+          "lon": 56.3,
+          "place": "Strait of Hormuz",
+          "source": "The Times of Israel",
+          "text": "The New York Times, citing unnamed US officials, reports that US–Iran exchanges of fire near the Strait of Hormuz have intensified over two weeks to their heaviest since summer, with US losses beyond what the Pentagon has acknowledged; the Pentagon and White House maintain the situation is under control, the Times of Israel reports.",
+          "time": "2026-12-03",
+          "url": "https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer/"
+        }
+      ],
+      "note": "NYT report, via Times of Israel, says fighting around Hormuz is the most intense since summer.",
+      "status": "new"
+    },
+    "israel": {
+      "items": [],
+      "note": "No new Israel/Gaza/Lebanon/Yemen developments confirmed by an approved source since the last reports.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 55.6,
+          "lon": 51.8,
+          "place": "Nizhnekamsk",
+          "source": "Kyiv Independent",
+          "text": "UPDATE: Ukraine's General Staff says Ukrainian forces struck the Taneco oil refinery in Nizhnekamsk, Tatarstan, overnight, hitting a processing unit and a storage tank; the city's mayor reported damage in the industrial zone, and the Kyiv Independent could not independently verify the strike.",
+          "time": "2026-12-03T13:30Z",
+          "url": "https://kyivindependent.com/ukraine-strikes-major-russian-oil-refinery-in-tatarstan-general-staff-says/"
+        }
+      ],
+      "note": "Ukraine says it struck the Taneco oil refinery in Tatarstan.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
