@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-03T10:15:00Z",
+  "sections": {
+    "china": {
+      "items": [],
+      "note": "No new US–China item from an approved source could be verified for this window.",
+      "status": "quiet"
+    },
+    "global": {
+      "items": [],
+      "note": "No further verified item from the last 24 hours beyond earlier NATO coverage; some pages could not be opened.",
+      "status": "quiet"
+    },
+    "latam": {
+      "items": [],
+      "note": "No new verified Venezuela/Latin America item found for this window.",
+      "status": "quiet"
+    },
+    "russia": {
+      "items": [],
+      "note": "No new verified US–Russia item found for this window.",
+      "status": "quiet"
+    },
+    "ukraine": {
+      "items": [],
+      "note": "No new verified US–Ukraine development found beyond what was already reported.",
+      "status": "quiet"
+    }
+  },
+  "urgent": []
+}

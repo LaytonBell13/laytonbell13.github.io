@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-03T10:29:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [
+        {
+          "flag": "Claim by a party to the conflict",
+          "lat": 26.6,
+          "lon": 56.3,
+          "place": "Strait of Hormuz",
+          "source": "Al Jazeera",
+          "text": "Iran's Revolutionary Guards say a tanker was hit in the Strait of Hormuz; no independent confirmation was found.",
+          "time": "2026-12-03",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+        }
+      ],
+      "note": "Iran's Revolutionary Guards say a tanker was hit in Hormuz; no independent confirmation found.",
+      "status": "new"
+    },
+    "israel": {
+      "items": [],
+      "note": "No new Israel/Gaza/Lebanon/Yemen developments since the last reports.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 50.5,
+          "lon": 30.5,
+          "place": "Kyiv",
+          "source": "Ukrinform",
+          "text": "UPDATE: The number injured in this morning's Russian drone strikes on Kyiv, which damaged shopping malls, rose to 26 as of 11:15 local time, with four dead, according to the Kyiv City Military Administration.",
+          "time": "2026-12-03T09:55Z",
+          "url": "https://www.ukrinform.net/rubric-ato/4191247-four-killed-26-injured-in-russian-strikes-on-kyiv.html"
+        }
+      ],
+      "note": "Injury count from this morning's strikes on Kyiv rises to 26; four dead.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
