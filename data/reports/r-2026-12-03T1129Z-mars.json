@@ -1,0 +1,82 @@
+{
+  "at": "2026-12-03T11:29:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "flights": {
+      "items": [],
+      "note": "No new military air or naval movement reports found.",
+      "status": "quiet"
+    },
+    "indpak": {
+      "items": [],
+      "note": "No new India–Pakistan items found.",
+      "status": "quiet"
+    },
+    "iran": {
+      "items": [],
+      "note": "No new US–Iran developments beyond the tanker claim already reported.",
+      "status": "quiet"
+    },
+    "israel": {
+      "items": [],
+      "note": "No new Israel/Gaza/Lebanon/Yemen developments since the last reports.",
+      "status": "quiet"
+    },
+    "nk": {
+      "items": [
+        {
+          "flag": "Single source",
+          "source": "NK News",
+          "text": "A US presidential memorandum says Cambodia seized three ships carrying North Korean cargo in violation of UN sanctions, NK News reports; it does not name the vessels or give dates.",
+          "time": "2026-12-03T10:25Z",
+          "url": "https://www.nknews.org/2026/12/cambodia-seized-three-ships-for-carrying-north-korean-cargo-us-says/"
+        }
+      ],
+      "note": "A US government document says Cambodia seized three ships carrying North Korean cargo.",
+      "status": "new"
+    },
+    "pizzint": {
+      "items": [],
+      "note": "No new Hormuz shipping warnings or transit news",
+      "status": "quiet"
+    },
+    "taiwan": {
+      "items": [],
+      "note": "No new Taiwan Strait developments found.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 50.5,
+          "lon": 30.5,
+          "place": "Kyiv",
+          "source": "Ukrinform",
+          "text": "UPDATE: The death toll from today's Russian drone attack on Kyiv has risen to five, the Kyiv City Military Administration said.",
+          "time": "2026-12-03T11:15Z",
+          "url": "https://www.ukrinform.net/rubric-ato/4191292-death-toll-from-russian-attack-on-kyiv-rises-to-five.html"
+        },
+        {
+          "flag": "Claim by a party to the conflict",
+          "lat": 50.6,
+          "lon": 36.6,
+          "place": "Belgorod region",
+          "source": "The Moscow Times",
+          "text": "Russian regional governors said Ukrainian attacks killed a man in the Kursk region and another in the Belgorod region.",
+          "time": "2026-12-03T10:38Z",
+          "url": "https://www.themoscowtimes.com/2026/12/03/ukrainian-drones-kill-2-strike-tatarstan-s-industrial-hub-a812440"
+        }
+      ],
+      "note": "Kyiv death toll from today's strikes rises to five; Russian officials report two killed in border regions.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
