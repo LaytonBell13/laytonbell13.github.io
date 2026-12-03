@@ -1,0 +1,56 @@
+{
+  "at": "2026-12-03T06:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [],
+      "note": "No new US–Iran developments found for the last ~90 minutes.",
+      "status": "quiet"
+    },
+    "israel": {
+      "items": [
+        {
+          "lat": 24.7,
+          "lon": 46.7,
+          "place": "Riyadh",
+          "source": "Al Jazeera",
+          "text": "Saudi authorities said debris from an intercepted Houthi cruise missile hit a Riyadh office tower, injuring at least four people; the Houthis had not immediately commented.",
+          "time": "2026-12-03",
+          "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+        },
+        {
+          "flag": "Single source",
+          "source": "The Times of Israel",
+          "text": "Israeli and Lebanese military representatives are due to hold a new round of talks next week after a months-long lull, according to a source cited by The Times of Israel.",
+          "time": "2026-12-03",
+          "url": "https://www.timesofisrael.com/liveblog-december-03-2026/"
+        }
+      ],
+      "note": "Debris from an intercepted Houthi missile injures four in Riyadh; Israel–Lebanon military talks reported for next week.",
+      "status": "new"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 47.8,
+          "lon": 35.1,
+          "place": "Zaporizhzhia",
+          "source": "Kyiv Independent",
+          "text": "UPDATE: Russian glide bomb attacks on Zaporizhzhia on Dec. 2 killed five people, four of them at a residential building, and injured others including children, Ukrainian officials said.",
+          "time": "2026-12-03T03:44Z",
+          "url": "https://kyivindependent.com/4-killed-14-injured-in-zaporizhzhia-following-russian-glide-bomb-attack/"
+        }
+      ],
+      "note": "Glide bombs on Zaporizhzhia on Dec 2 killed five, Ukrainian officials say.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}

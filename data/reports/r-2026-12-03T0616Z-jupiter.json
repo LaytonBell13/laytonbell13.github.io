@@ -1,0 +1,99 @@
+{
+  "at": "2026-12-03T06:16:00Z",
+  "sections": {
+    "china": {
+      "items": [
+        {
+          "source": "SCMP",
+          "text": "The Pentagon said it is aware of a Chinese space weapon test, and President Trump said the US is looking into the reports and is also testing in space. No Chinese response to this was found.",
+          "time": "2026-12-02",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376492/trump-touts-us-space-tests-after-report-chinese-anti-satellite-weapon"
+        },
+        {
+          "lat": 38.9,
+          "lon": -77,
+          "place": "Washington",
+          "source": "Al Jazeera",
+          "text": "Lawmakers questioned Nvidia over suspected diversion of AI chips to China; Al Jazeera, citing Reuters, reported that US authorities have subpoenaed the company for help with ongoing investigations. Nvidia said it has cooperated with government requests.",
+          "time": "2026-12-02",
+          "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned"
+        },
+        {
+          "flag": "Single source",
+          "source": "CNBC",
+          "text": "CNBC reported that Blanche said Nvidia is not under investigation for illegal chip sales (headline only; article could not be opened).",
+          "time": "2026-12-02",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
+        },
+        {
+          "flag": "Single source",
+          "lat": 38.9,
+          "lon": -77,
+          "place": "Washington",
+          "source": "CNBC",
+          "text": "CNBC reported that US lawmakers are set to vote on shutting Chinese automakers out of the American market (headline only; article could not be opened).",
+          "time": "2026-12-03",
+          "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html"
+        }
+      ],
+      "note": "Space weapon test report, Nvidia chip-diversion scrutiny, Chinese automaker vote.",
+      "status": "new"
+    },
+    "latam": {
+      "items": [],
+      "note": "Nothing new in the window; the latest found was a US boat strike on Nov. 30, before this period.",
+      "status": "quiet"
+    },
+    "russia": {
+      "items": [
+        {
+          "flag": "Single source",
+          "lat": 55.8,
+          "lon": 37.6,
+          "place": "Moscow",
+          "source": "The Moscow Times (Russian service)",
+          "text": "Kremlin spokesman Dmitry Peskov said Russia and the US have not normalized diplomatic relations, and that no irritants or sanctions have been lifted.",
+          "time": "2026-12-02T08:00Z",
+          "url": "https://ru.themoscowtimes.com/2026/12/02/ves-nabor-razdrazhiteley-ostaetsya-v-kremle-pozhalovalis-na-otsutstvie-a813406"
+        }
+      ],
+      "note": "Kremlin says no progress on bilateral irritants with the US.",
+      "status": "new"
+    },
+    "ukraine": {
+      "items": [
+        {
+          "lat": 38.9,
+          "lon": -77,
+          "place": "Washington",
+          "source": "Meduza",
+          "text": "Envoys Steve Witkoff and Jared Kushner gave the Senate Foreign Relations Committee a closed-door briefing on Russia-Ukraine mediation; some Democrats said they remained unsatisfied, while Republican chair Jim Risch said the envoys did a good job.",
+          "time": "2026-12-02 (briefing reported as Dec. 1)",
+          "url": "https://meduza.io/en/feature/2026/12/02/witkoff-and-kushner-brief-the-senate-on-russia-ukraine-peace-talks-for-the-first-time-draw-democratic-criticism"
+        },
+        {
+          "lat": 50.8,
+          "lon": 4.4,
+          "place": "Brussels",
+          "source": "Al Jazeera",
+          "text": "At the NATO foreign ministers' meeting, Secretary of State Marco Rubio warned that the Russia-Ukraine war could spread into other countries.",
+          "time": "2026-12-02",
+          "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats"
+        },
+        {
+          "lat": 50.8,
+          "lon": 4.4,
+          "place": "Brussels",
+          "source": "Kyiv Independent",
+          "text": "Rubio said he did not see why Poland's proposal to shoot down Russian missiles over Ukraine would be controversial, adding it would likely need coordination with Ukraine; the US has not explicitly endorsed the plan.",
+          "time": "2026-12-03T02:29Z",
+          "url": "https://kyivindependent.com/i-dont-see-why-that-would-be-controversial-rubio-signals-openness-to-intercepting-russian-missiles-over-ukraine/"
+        }
+      ],
+      "note": "Envoys brief senators; Rubio speaks on spillover and missile intercepts at NATO.",
+      "status": "new"
+    }
+  },
+  "tier": "jupiter",
+  "urgent": []
+}
