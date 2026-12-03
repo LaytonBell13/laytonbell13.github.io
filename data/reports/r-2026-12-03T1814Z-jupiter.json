@@ -1,0 +1,68 @@
+{
+  "at": "2026-12-03T18:14:00Z",
+  "sections": {
+    "china": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 39.9,
+          "lon": 116.4,
+          "place": "Beijing",
+          "source": "Chinese Foreign Ministry (embassy transcript)",
+          "text": "UPDATE: Asked about a US House vote on a permanent ban on Chinese vehicles, China's Foreign Ministry spokesperson said protectionism would harm US companies and consumers and disrupt supply chains, and urged the US to stop politicizing trade.",
+          "time": "2026-12-03",
+          "url": "https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261203_12072713.htm"
+        },
+        {
+          "flag": "Update",
+          "lat": 39.9,
+          "lon": 116.4,
+          "place": "Beijing",
+          "source": "Chinese Foreign Ministry (embassy transcript)",
+          "text": "UPDATE: Asked about Nvidia CEO Jensen Huang acknowledging that some chips were diverted to China, the spokesperson said they were not familiar with the specifics and that China's position on US chip export controls is unchanged.",
+          "time": "2026-12-03",
+          "url": "https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261203_12072713.htm"
+        },
+        {
+          "lat": 39.9,
+          "lon": 116.4,
+          "place": "Beijing",
+          "source": "Chinese Foreign Ministry (embassy transcript)",
+          "text": "Asked by Bloomberg about a possible US–China–Russia leaders' meeting in the US in the coming weeks, the Chinese spokesperson said they had no information to offer.",
+          "time": "2026-12-03",
+          "url": "https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261203_12072713.htm"
+        }
+      ],
+      "note": "China's Foreign Ministry responds on the US vehicle ban and Nvidia chips.",
+      "status": "new"
+    },
+    "latam": {
+      "items": [],
+      "note": "No new dated Venezuela/Latin America development found since the last report.",
+      "status": "quiet"
+    },
+    "russia": {
+      "items": [],
+      "note": "No new dated US–Russia development confirmed from an approved source since the last report.",
+      "status": "quiet"
+    },
+    "ukraine": {
+      "items": [
+        {
+          "flag": "Update; Single source",
+          "lat": 50.8,
+          "lon": 4.4,
+          "place": "Brussels",
+          "source": "Al Jazeera",
+          "text": "UPDATE: Asked whether Ukraine should stop long-range attacks, Secretary of State Marco Rubio said he would not tell Ukraine how to fight its war; NATO chief Mark Rutte said allies currently have no consensus on intercepting missiles over Ukraine.",
+          "time": "2026-12-03 (remarks made Dec. 2)",
+          "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in"
+        }
+      ],
+      "note": "Further detail from Rubio and NATO's Rutte in Brussels.",
+      "status": "new"
+    }
+  },
+  "tier": "jupiter",
+  "urgent": []
+}
