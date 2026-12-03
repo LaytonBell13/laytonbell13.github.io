@@ -1,0 +1,86 @@
+{
+  "at": "2026-12-03T13:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 26.6,
+          "lon": 56.3,
+          "place": "Strait of Hormuz",
+          "source": "Al Jazeera",
+          "text": "UPDATE: Iran's Revolutionary Guards navy says the tanker it reported hit in the Strait of Hormuz struck a sea mine after taking what it calls an unauthorised southern route; the claim is not independently verified.",
+          "time": "2026-12-03",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+        }
+      ],
+      "note": "Iran's Guards now say the tanker in Hormuz hit a sea mine; unverified.",
+      "status": "new"
+    },
+    "israel": {
+      "items": [
+        {
+          "lat": 24.7,
+          "lon": 46.7,
+          "place": "Riyadh",
+          "source": "Al Jazeera",
+          "text": "Debris from an intercepted Houthi cruise missile hit an office tower in Riyadh and wounded at least four people, Saudi Civil Defence said; the Houthis had not commented.",
+          "time": "2026-12-03",
+          "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+        },
+        {
+          "flag": "Claim by a party to the conflict",
+          "lat": 15.4,
+          "lon": 44.2,
+          "place": "Sanaa",
+          "source": "Al Jazeera",
+          "text": "The Houthis say Saudi warplanes carried out 124 air strikes across Yemen on Wednesday, causing civilian casualties; the Saudi-led coalition had not commented.",
+          "time": "2026-12-03",
+          "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+        },
+        {
+          "lat": 31.3,
+          "lon": 34.3,
+          "place": "Rafah",
+          "source": "Times of Israel",
+          "text": "US Maj. Gen. Jasper Jeffers, commander of the International Stabilization Force, said it aims to deploy up to 500 troops in Gaza within 60 days, starting in the Rafah sector.",
+          "time": "2026-12-03",
+          "url": "https://www.timesofisrael.com/liveblog_entry/gaza-force-chief-says-500-troops-to-deploy-to-rafah-will-eventually-facilitate-demilitarization"
+        }
+      ],
+      "note": "Houthi missile debris injures four in Riyadh; Gaza force aims for up to 500 troops within 60 days.",
+      "status": "new"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 50.5,
+          "lon": 30.5,
+          "place": "Kyiv",
+          "source": "Kyiv Independent",
+          "text": "UPDATE: Russian attacks killed 33 people and injured 124 across Ukraine over the past day, including 10 killed in Kyiv in the Dec. 2 daytime attack, the Kyiv Independent reports.",
+          "time": "2026-12-03T11:35Z",
+          "url": "https://kyivindependent.com/russian-attacks-kill-33-injure-124-across-ukraine-over-past-day-after-massive-daytime-attack-hits-kyiv/"
+        },
+        {
+          "flag": "Claim by a party to the conflict",
+          "source": "Kyiv Independent",
+          "text": "Ukraine's Air Force says Russia launched 88 drones overnight, 36 of them jet-powered, and that 76 were downed or suppressed as of 8 a.m. local time.",
+          "time": "2026-12-03T11:35Z",
+          "url": "https://kyivindependent.com/russian-attacks-kill-33-injure-124-across-ukraine-over-past-day-after-massive-daytime-attack-hits-kyiv/"
+        }
+      ],
+      "note": "Past-day toll across Ukraine put at 33 killed; 88 drones launched overnight.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}

@@ -1,10 +1,35 @@
 {
-  "at": "2026-12-02T13:50:00Z",
+  "at": "2026-12-03T13:46:00Z",
   "items": [
     {
-      "text": "The night was quiet across all channels: no new war, diplomacy, homeland, cyber, outage, weather, space, prediction-market or stock developments were reported from approved sources, and the US blockade of Iranian shipping remains in place as last reported.",
-      "topic": "Overnight",
-      "url": "https://maritime-executive.com/article/us-disables-chinese-owned-bulker-running-the-iran-blockade"
+      "text": "Russian attacks killed 33 people and injured 124 across Ukraine over the past day, including 10 killed in Kyiv on Wednesday, the Kyiv Independent reports.",
+      "topic": "Ukraine war",
+      "url": "https://kyivindependent.com/russian-attacks-kill-33-injure-124-across-ukraine-over-past-day-after-massive-daytime-attack-hits-kyiv/"
+    },
+    {
+      "text": "A new Russian drone attack on Kyiv on Thursday, which damaged shopping malls, has killed five people, city officials said.",
+      "topic": "Kyiv strikes",
+      "url": "https://www.ukrinform.net/rubric-ato/4191292-death-toll-from-russian-attack-on-kyiv-rises-to-five.html"
+    },
+    {
+      "text": "Iran's Revolutionary Guards say a tanker hit a sea mine in the Strait of Hormuz; this is not independently verified.",
+      "topic": "Strait of Hormuz",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+    },
+    {
+      "text": "Saudi officials say debris from an intercepted Houthi missile injured at least four people in Riyadh, while the Houthis say Saudi jets carried out 124 air strikes in Yemen on Wednesday (not confirmed by the Saudi-led coalition).",
+      "topic": "Saudi Arabia and Yemen",
+      "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+    },
+    {
+      "text": "Russia's Defence Ministry claims it shot down 918 Ukrainian drones overnight.",
+      "topic": "Drone war",
+      "url": "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage"
+    },
+    {
+      "text": "The Pentagon said it is aware of a reported Chinese space weapon test, and President Trump said the US is looking into it.",
+      "topic": "China and space",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376492/trump-touts-us-space-tests-after-report-chinese-anti-satellite-weapon"
     }
   ],
   "note": "Overnight summary"
