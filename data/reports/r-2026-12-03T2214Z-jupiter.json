@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-03T22:14:00Z",
+  "sections": {
+    "china": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 38.9,
+          "lon": -77,
+          "place": "Washington",
+          "source": "Office of Sen. Elissa Slotkin",
+          "text": "UPDATE: Sponsors in both chambers announced a deal in principle on a bill banning vehicles and connected-vehicle software and hardware linked to China or other foreign adversaries, phased in from Jan. 1, 2027; they want it passed this year.",
+          "time": "2026-12-03",
+          "url": "https://www.slotkin.senate.gov/2026/12/03/slotkin-moreno-reach-bipartisan-bicameral-agreement-to-ban-chinese-vehicles-in-america/"
+        }
+      ],
+      "note": "House and Senate backers announce a deal on a Chinese vehicle ban.",
+      "status": "new"
+    },
+    "latam": {
+      "items": [],
+      "note": "No new dated Venezuela/Latin America development confirmed from an approved source.",
+      "status": "quiet"
+    },
+    "russia": {
+      "items": [
+        {
+          "lat": 38.9,
+          "lon": -77,
+          "place": "Washington",
+          "source": "The Moscow Times",
+          "text": "Russia's embassy said Homeland Security officers detained Mikhail Akinchenko, a Washington correspondent for state broadcaster Channel One, on Dec. 2, and it demanded his immediate release; no official US reason had been reported.",
+          "time": "2026-12-03T09:47Z",
+          "url": "https://www.themoscowtimes.com/2026/12/03/russian-state-tv-journalist-detained-in-united-states-embassy-says-a812438"
+        },
+        {
+          "flag": "Single source; Claim by Russia",
+          "lat": 55.8,
+          "lon": 37.6,
+          "place": "Moscow",
+          "source": "Bloomberg",
+          "text": "Bloomberg reported that Russia warned of retaliation unless the US releases the journalist (headline only; article could not be opened).",
+          "time": "2026-12-03",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/russia-threatens-retaliation-over-journalist-s-detention-in-us"
+        }
+      ],
+      "note": "US detains a Russian state TV reporter; Moscow protests.",
+      "status": "new"
+    },
+    "ukraine": {
+      "items": [
+        {
+          "flag": "Update; Unverified (unnamed officials)",
+          "lat": 50.8,
+          "lon": 4.4,
+          "place": "Brussels",
+          "source": "Kyiv Independent (citing WSJ)",
+          "text": "UPDATE: The Wall Street Journal, citing unnamed NATO officials, reported that Secretary of State Marco Rubio privately told allies in Brussels that Russia is not serious about peace talks, that the US would keep negotiating, and that Europe should keep aiding Ukraine.",
+          "time": "2026-12-03T20:57Z",
+          "url": "https://kyivindependent.com/marco-rubio-casts-doubt-on-russian-seriousness-in-peace-talks-wsj-reports/"
+        },
+        {
+          "lat": 38.9,
+          "lon": -77,
+          "place": "Washington",
+          "source": "Meduza",
+          "text": "Thirty-eight House members (37 Democrats, one Republican) asked President Trump and Rubio to remove envoy Steve Witkoff from the Russia-Ukraine talks, citing concerns about his loyalty to the Kremlin and his business interests; no White House response was reported.",
+          "time": "2026-12-03",
+          "url": "https://meduza.io/en/news/2026/12/03/dozens-of-u-s-lawmakers-urge-trump-to-remove-witkoff-from-russia-ukraine-peace-talks-arguing-that-he-is-loyal-to-the-kremlin"
+        }
+      ],
+      "note": "Report of Rubio's private doubts about Russia; House members seek Witkoff's removal.",
+      "status": "new"
+    }
+  },
+  "tier": "jupiter",
+  "urgent": []
+}
