@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-03T14:14:00Z",
+  "sections": {
+    "china": {
+      "items": [
+        {
+          "flag": "Single source",
+          "source": "CNBC",
+          "text": "CNBC reported that Nvidia chips helped train the AI of a Chinese satellite that Iran then used to attack the US (headline only; article could not be opened).",
+          "time": "2026-12-03",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+        }
+      ],
+      "note": "CNBC report links Nvidia chips to a Chinese satellite it says Iran used against the US.",
+      "status": "new"
+    },
+    "latam": {
+      "items": [],
+      "note": "Nothing new found; the latest boat strike located dates to about Nov. 30.",
+      "status": "quiet"
+    },
+    "russia": {
+      "items": [],
+      "note": "No new dated US–Russia development found since the last report.",
+      "status": "quiet"
+    },
+    "ukraine": {
+      "items": [],
+      "note": "No new dated US–Ukraine development confirmed by an approved source since the last report.",
+      "status": "quiet"
+    }
+  },
+  "tier": "jupiter",
+  "urgent": []
+}

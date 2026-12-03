@@ -1,0 +1,68 @@
+{
+  "at": "2026-12-03T14:29:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [
+        {
+          "flag": "Claim by a party to the conflict",
+          "lat": 26.6,
+          "lon": 56.3,
+          "place": "Strait of Hormuz",
+          "source": "Al Jazeera",
+          "text": "Iran's army says it detected and shot down a reconnaissance drone over the Gulf near the Strait of Hormuz; no independent confirmation was found.",
+          "time": "2026-12-03",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+        }
+      ],
+      "note": "Iran's army says it downed a reconnaissance drone near Hormuz; not independently verified.",
+      "status": "new"
+    },
+    "israel": {
+      "items": [
+        {
+          "flag": "Claim by a party to the conflict",
+          "lat": 31.4,
+          "lon": 34.4,
+          "place": "Nuseirat",
+          "source": "Times of Israel",
+          "text": "Israel's military says separate strikes in Gaza on Tuesday killed two Hamas commanders who took part in the October 7, 2023 attack, one in Nuseirat and one in Jabalia.",
+          "time": "2026-12-03T13:36Z",
+          "url": "https://www.timesofisrael.com/liveblog_entry/strikes-kill-two-hamas-commanders-who-took-part-in-october-7-attack-idf"
+        },
+        {
+          "flag": "Single source",
+          "source": "Times of Israel",
+          "text": "Israeli and Lebanese military representatives are to hold a new round of talks next week, a source told the Times of Israel; the sides remain at odds over Hezbollah's disarmament and Israeli military operations.",
+          "time": "2026-12-03",
+          "url": "https://www.timesofisrael.com/liveblog-december-03-2026/"
+        }
+      ],
+      "note": "IDF says it killed two Hamas commanders; Israel–Lebanon military talks reported for next week.",
+      "status": "new"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 50.5,
+          "lon": 30.5,
+          "place": "Kyiv",
+          "source": "The Moscow Times",
+          "text": "UPDATE: Germany summoned Russia's ambassador over Wednesday's drone strike near its Kyiv embassy, which damaged windows and the facade; Britain had also summoned Russia's envoy, and Russia's Foreign Ministry denied responsibility, blaming Ukrainian air defenses.",
+          "time": "2026-12-03T13:45Z",
+          "url": "https://www.themoscowtimes.com/2026/12/03/germany-summons-russian-ambassador-after-provocative-attack-near-embassy-in-kyiv-a812442"
+        }
+      ],
+      "note": "Germany summons Russia's ambassador over a drone strike near its Kyiv embassy.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
