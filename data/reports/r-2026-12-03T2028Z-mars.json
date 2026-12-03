@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-03T20:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; its location data was not loading. Unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [
+        {
+          "flag": "Claim by a party to the conflict",
+          "source": "CNBC",
+          "text": "Iran has threatened to retaliate across the region if its energy sites are attacked, CNBC reports; this rests on the headline, as the article text could not be opened.",
+          "time": "2026-12-03",
+          "url": "https://cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
+        }
+      ],
+      "note": "Iran is reported to be threatening regional retaliation if its energy sites are hit.",
+      "status": "new"
+    },
+    "israel": {
+      "items": [
+        {
+          "lat": 48.9,
+          "lon": 2.4,
+          "place": "Paris",
+          "source": "The Times of Israel",
+          "text": "French prosecutors charged former Syrian general Bassam al-Hassan with complicity in crimes against humanity and war crimes over the 2013 chemical weapons attacks in Syria, a day after his extradition from Lebanon, the Times of Israel reports, citing AFP.",
+          "time": "2026-12-03",
+          "url": "https://www.timesofisrael.com/liveblog_entry/france-indicts-former-syrian-general-over-2013-chemical-weapons-attacks/"
+        }
+      ],
+      "note": "France charges a former Syrian general over the 2013 chemical attacks.",
+      "status": "new"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 50.5,
+          "lon": 30.5,
+          "place": "Kyiv",
+          "source": "Kyiv Independent",
+          "text": "UPDATE: Russian drone strikes on Kyiv and Kyiv Oblast today killed at least six people and injured 53, local officials said; President Zelensky urged allies to speed up air defense deliveries.",
+          "time": "2026-12-03T19:11Z",
+          "url": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50/"
+        }
+      ],
+      "note": "Toll from today's strikes on Kyiv city and region rises to at least six dead.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
