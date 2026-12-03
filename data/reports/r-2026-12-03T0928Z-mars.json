@@ -1,0 +1,38 @@
+{
+  "at": "2026-12-03T09:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [],
+      "note": "No new US–Iran developments confirmed from approved sources since the last report.",
+      "status": "quiet"
+    },
+    "israel": {
+      "items": [],
+      "note": "No new Israel/Gaza/Lebanon/Yemen developments since the last reports.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "lat": 50.5,
+          "lon": 30.5,
+          "place": "Kyiv",
+          "source": "Kyiv Independent",
+          "text": "A Russian strike hit a shopping center in Kyiv's Obolonskyi district this morning, killing at least four people and injuring 12, according to Mayor Vitali Klitschko.",
+          "time": "2026-12-03T08:39Z",
+          "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
+        }
+      ],
+      "note": "A Russian strike on a Kyiv shopping center this morning killed at least four, the mayor says.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
