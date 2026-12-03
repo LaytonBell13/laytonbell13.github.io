@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-03T08:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [],
+      "note": "No new US–Iran developments confirmed from approved sources since the last report.",
+      "status": "quiet"
+    },
+    "israel": {
+      "items": [],
+      "note": "No new Israel/Gaza/Lebanon/Yemen developments since the last reports.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Claim by a party to the conflict",
+          "lat": 55.6,
+          "lon": 51.8,
+          "place": "Nizhnekamsk",
+          "source": "Meduza",
+          "text": "Russia's Defence Ministry said it shot down 918 Ukrainian drones overnight over several regions and Crimea; the mayor of Nizhnekamsk reported damage in the city's industrial zone and no casualties there.",
+          "time": "2026-12-03",
+          "url": "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage"
+        }
+      ],
+      "note": "Russia claims it downed 918 Ukrainian drones overnight.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
