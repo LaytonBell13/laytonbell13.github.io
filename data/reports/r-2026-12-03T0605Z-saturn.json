@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-03T06:05:00Z",
+  "sections": {
+    "attacks": {
+      "items": [],
+      "note": "Catch-up run after interrupted runs since the 4 PM CT run. No new attack, DHS/FBI alert or disrupted plot dated in the period; results were earlier plot cases.",
+      "status": "quiet"
+    },
+    "grid": {
+      "items": [],
+      "note": "No new large US outage or infrastructure incident dated in the period; results were earlier outages.",
+      "status": "quiet"
+    },
+    "health": {
+      "items": [],
+      "note": "No new CDC HAN, WHO declaration or wide recall dated in the period; results were earlier outbreak updates.",
+      "status": "quiet"
+    }
+  },
+  "tier": "saturn",
+  "urgent": []
+}

@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-03T06:05:00Z",
+  "sections": {
+    "cyber": {
+      "items": [],
+      "note": "No new significant US cyberattack or CISA/FBI advisory dated since the last full run; results were earlier advisories.",
+      "status": "quiet"
+    },
+    "media": {
+      "items": [],
+      "note": "No new major entertainment, platform or industry item confirmed as dated since the last full run; results were undated or older.",
+      "status": "quiet"
+    },
+    "outages": {
+      "items": [],
+      "note": "Catch-up run after interrupted runs since the 7 PM CT full run. No current outages found; coverage in results was undated or older.",
+      "status": "quiet"
+    }
+  },
+  "tier": "mercury",
+  "urgent": []
+}
