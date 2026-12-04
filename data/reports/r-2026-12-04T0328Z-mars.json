@@ -1,0 +1,85 @@
+{
+  "at": "2026-12-04T03:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "flights": {
+      "items": [
+        {
+          "flag": "Single source",
+          "lat": 12,
+          "lon": 113,
+          "place": "South China Sea",
+          "source": "The War Zone",
+          "text": "The War Zone reports the carrier USS George Washington has returned to the Western Pacific after Middle East combat operations and was in the South China Sea after transiting the Singapore Strait on Nov. 29; the carriers Theodore Roosevelt and George H.W. Bush remain in the Middle East.",
+          "time": "2026-12-03",
+          "url": "https://www.twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east"
+        }
+      ],
+      "note": "The War Zone reports the carrier George Washington is back in the Western Pacific, leaving two carriers in the Middle East.",
+      "status": "new"
+    },
+    "indpak": {
+      "items": [],
+      "note": "No new India–Pakistan items found.",
+      "status": "quiet"
+    },
+    "iran": {
+      "items": [],
+      "note": "No new US–Iran developments confirmed since the last reports.",
+      "status": "quiet"
+    },
+    "israel": {
+      "items": [],
+      "note": "No new Israel/Gaza/Lebanon/Yemen developments confirmed since the last reports.",
+      "status": "quiet"
+    },
+    "nk": {
+      "items": [],
+      "note": "No new North Korea security developments found in the past few hours.",
+      "status": "quiet"
+    },
+    "pizzint": {
+      "items": [],
+      "note": "No new Hormuz shipping warnings or transit news",
+      "status": "quiet"
+    },
+    "taiwan": {
+      "items": [],
+      "note": "No new Taiwan Strait developments found.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Unverified; single source",
+          "lat": 56.2,
+          "lon": 43.5,
+          "place": "Dzerzhinsk",
+          "source": "Kyiv Independent",
+          "text": "Residents reported fires and explosions near two military-industrial sites in Russia's Nizhny Novgorod region during an overnight drone attack, the Kyiv Independent reports, citing the outlet Astra; it could not verify the reports, and damage and casualties are unclear.",
+          "time": "2026-12-04T03:14Z",
+          "url": "https://kyivindependent.com/fires-explosions-reported-in-russias-nizhny-novgorod-oblast-amid-drone-attack/"
+        },
+        {
+          "flag": "Unverified; single source",
+          "lat": 45.3,
+          "lon": 37.4,
+          "place": "Temryuk",
+          "source": "Kyiv Independent",
+          "text": "Explosions were reported near the port of Temryuk in Russia's Krasnodar region during an apparent Ukrainian drone attack; the Kyiv Independent could not verify the targets or the extent of damage.",
+          "time": "2026-12-04T00:54Z",
+          "url": "https://kyivindependent.com/explosions-reported-at-temryuk-port-amid-ukrainian-drone-attack/"
+        }
+      ],
+      "note": "Overnight drone attacks reported in Russia's Nizhny Novgorod region and at Temryuk port; not verified.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
