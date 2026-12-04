@@ -1,0 +1,79 @@
+{
+  "at": "2026-12-04T02:14:00Z",
+  "sections": {
+    "china": {
+      "items": [],
+      "note": "No new US–China development confirmed from an approved source since the last report.",
+      "status": "quiet"
+    },
+    "latam": {
+      "items": [
+        {
+          "flag": "Single source",
+          "lat": 10.5,
+          "lon": -66.9,
+          "place": "Caracas",
+          "source": "Bloomberg",
+          "text": "Bloomberg reported that Edmundo González, whom the US and other countries recognized as winner of Venezuela's 2024 election, ended two years of exile and arrived in Caracas (headline only for the arrival; article could not be opened).",
+          "time": "2026-12-03",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/venezuela-opposition-leader-gonzalez-ends-exile-to-return-home"
+        }
+      ],
+      "note": "Venezuelan opposition figure Edmundo González reported back in Caracas.",
+      "status": "new"
+    },
+    "russia": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 38.9,
+          "lon": -77,
+          "place": "Washington",
+          "source": "CBS News",
+          "text": "UPDATE: DHS said Channel One correspondent Mikhail Akinchenko should not have been admitted to the US in 2022, is subject to removal and will stay in ICE custody during proceedings; it did not say what law he is accused of breaking.",
+          "time": "2026-12-04T00:00Z",
+          "url": "https://cbsnews.com/news/reporter-russia-channel-one-immigration-arrest"
+        },
+        {
+          "flag": "Update; Claim by Russia",
+          "lat": 55.8,
+          "lon": 37.6,
+          "place": "Moscow",
+          "source": "Kyiv Independent",
+          "text": "UPDATE: Russian Foreign Ministry spokeswoman Maria Zakharova called the immigration accusation unfounded, demanded consular access and warned of reciprocal action unless he is released, confirming the earlier headline-only report of a retaliation warning.",
+          "time": "2026-12-03T18:46Z",
+          "url": "https://kyivindependent.com/russia-threatens-response-after-us-detains-state-tv-reporter"
+        }
+      ],
+      "note": "DHS comments on the detained Russian reporter; Moscow warns of reciprocal action.",
+      "status": "new"
+    },
+    "ukraine": {
+      "items": [
+        {
+          "lat": 50.5,
+          "lon": 30.5,
+          "place": "Kyiv",
+          "source": "Al Jazeera",
+          "text": "Zelensky said Ukraine is still waiting for the Pentagon to sign off on anti-ballistic interceptors. Al Jazeera also reported that Rubio told NBC on Wednesday the US is prepared to authorize European transfers from their stocks through the PURL program.",
+          "time": "2026-12-03T23:53Z",
+          "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify"
+        },
+        {
+          "flag": "Update; Unverified",
+          "lat": 50.8,
+          "lon": 4.4,
+          "place": "Brussels",
+          "source": "Bloomberg",
+          "text": "UPDATE: Bloomberg also reported that Rubio told NATO allies Russia is not serious about Ukraine peace (headline only; article could not be opened, sourcing not checked).",
+          "time": "2026-12-03",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/rubio-told-nato-allies-russia-isn-t-serious-about-ukraine-peace"
+        }
+      ],
+      "note": "Zelensky says Pentagon approval for interceptors is still pending; Bloomberg also reports Rubio's doubts about Russia.",
+      "status": "new"
+    }
+  },
+  "tier": "jupiter",
+  "urgent": []
+}
