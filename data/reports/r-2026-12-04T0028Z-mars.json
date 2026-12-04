@@ -1,0 +1,49 @@
+{
+  "at": "2026-12-04T00:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [],
+      "note": "No new US–Iran developments confirmed since the last reports.",
+      "status": "quiet"
+    },
+    "israel": {
+      "items": [
+        {
+          "flag": "Update; claim by a party to the conflict; single source",
+          "lat": 24.7,
+          "lon": 46.7,
+          "place": "Riyadh",
+          "source": "PBS NewsHour",
+          "text": "UPDATE: The Houthis' military spokesman claimed their attacks hit targets in Riyadh and energy sites and killed or wounded many Saudi troops at two southern camps; the claims are unverified.",
+          "time": "2026-12-03T20:55Z",
+          "url": "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news"
+        },
+        {
+          "flag": "Single source",
+          "lat": 31.5,
+          "lon": 34.5,
+          "place": "Gaza City",
+          "source": "PBS NewsHour",
+          "text": "Gaza's Health Ministry says the central ambulance station in Gaza City lacks diesel for the generator that powers its oxygen station and refrigeration for medicines and vaccines, and has appealed to UN and humanitarian groups for fuel.",
+          "time": "2026-12-03T20:55Z",
+          "url": "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news"
+        }
+      ],
+      "note": "Houthis claim hits on Riyadh and energy sites; Gaza City ambulance station reported short of diesel.",
+      "status": "new"
+    },
+    "ukrwar": {
+      "items": [],
+      "note": "No new Ukraine war developments found since the last reports.",
+      "status": "quiet"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
