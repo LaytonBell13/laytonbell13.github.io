@@ -1,0 +1,74 @@
+{
+ "at": "2026-12-04T19:28:00Z",
+ "doughcon": {
+  "changed": false,
+  "label": "FADE OUT",
+  "level": 5,
+  "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; its location data was not loading. Unofficial indicator."
+ },
+ "sections": {
+  "flights": {
+   "items": [],
+   "note": "No new military air or naval moves found in the past few hours.",
+   "status": "quiet"
+  },
+  "indpak": {
+   "items": [],
+   "note": "No new India–Pakistan developments found.",
+   "status": "quiet"
+  },
+  "iran": {
+   "items": [
+    {
+     "flag": "Claim by a party to the conflict",
+     "lat": 26.6,
+     "lon": 56.3,
+     "place": "Strait of Hormuz",
+     "source": "The Times of Israel",
+     "text": "CENTCOM says a US military aircraft destroyed an Iranian sea drone on Dec. 3 as it tried to lay mines in the Strait of Hormuz, and that more than 4,000 commercial vessels have transited under US military protection in recent months, the Times of Israel reports.",
+     "time": "2026-12-04T19:15Z",
+     "url": "https://www.timesofisrael.com/liveblog_entry/us-destroys-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz/"
+    },
+    {
+     "flag": "Single source",
+     "lat": 33.7,
+     "lon": 73.1,
+     "place": "Islamabad",
+     "source": "The Times of Israel",
+     "text": "Pakistani Prime Minister Shehbaz Sharif offered to mediate between Iran and the US and invited both to hold talks in Islamabad, the Times of Israel reports.",
+     "time": "2026-12-04T15:31Z",
+     "url": "https://www.timesofisrael.com/liveblog_entry/pakistan-pm-offers-to-host-iran-us-talks-in-islamabad/"
+    }
+   ],
+   "note": "CENTCOM says it destroyed another Iranian mine-laying sea drone; Pakistan offers to host US–Iran talks.",
+   "status": "new"
+  },
+  "israel": {
+   "items": [],
+   "note": "No new Israel/Gaza/Lebanon/Yemen developments confirmed from approved sources since the last reports.",
+   "status": "quiet"
+  },
+  "nk": {
+   "items": [],
+   "note": "No new North Korea developments confirmed from approved sources.",
+   "status": "quiet"
+  },
+  "pizzint": {
+   "items": [],
+   "note": "No new Hormuz shipping warnings or transit news",
+   "status": "quiet"
+  },
+  "taiwan": {
+   "items": [],
+   "note": "No new Taiwan Strait developments found in the past few hours.",
+   "status": "quiet"
+  },
+  "ukrwar": {
+   "items": [],
+   "note": "No new Ukraine war developments confirmed since the last reports.",
+   "status": "quiet"
+  }
+ },
+ "tier": "mars",
+ "urgent": []
+}
