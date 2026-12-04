@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-04T10:15:00Z",
+  "sections": {
+    "china": {
+      "items": [],
+      "note": "No new US–China development found since the last report.",
+      "status": "quiet"
+    },
+    "global": {
+      "items": [],
+      "note": "No item from the last 24 hours could be confirmed with a usable article from an approved source; this is a gap in confirmation, not proof of no news.",
+      "status": "quiet"
+    },
+    "latam": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 10.5,
+          "lon": -66.9,
+          "place": "Caracas",
+          "source": "NPR",
+          "text": "UPDATE: NPR's headline reports that Edmundo González, widely recognized as winner of Venezuela's 2024 presidential election, has returned from exile in Spain (article could not be opened), backing the earlier headline-only Bloomberg report.",
+          "time": "2026-12-04",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+        }
+      ],
+      "note": "González's return to Venezuela now has a second outlet.",
+      "status": "new"
+    },
+    "russia": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 38.9,
+          "lon": -77.1,
+          "place": "Arlington, Virginia",
+          "source": "The Moscow Times",
+          "text": "UPDATE: The Moscow Times reported that DHS accused detained Channel One correspondent Mikhail Akinchenko of taking payment from a sanctioned Russian entity without a US Treasury license; Channel One says he is in the US legally. Earlier accounts had said no specific law was named.",
+          "time": "2026-12-03",
+          "url": "https://www.themoscowtimes.com/2026/12/03/u-s-arrests-russian-state-tv-reporter-accusing-him-of-sanctions-violations-a812438"
+        }
+      ],
+      "note": "A sanctions allegation is reported against the detained Russian state TV correspondent.",
+      "status": "new"
+    },
+    "ukraine": {
+      "items": [],
+      "note": "No new US–Ukraine development found since the last report.",
+      "status": "quiet"
+    }
+  },
+  "tier": "jupiter",
+  "urgent": []
+}
