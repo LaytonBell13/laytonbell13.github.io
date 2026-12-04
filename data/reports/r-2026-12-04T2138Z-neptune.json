@@ -1,0 +1,12 @@
+{
+ "at": "2026-12-04T21:38:00Z",
+ "sections": {
+  "weather": {
+   "items": [],
+   "note": "Nothing new: searches returned no current-dated NWS warnings, qualifying earthquakes, tsunami messages, or live independent meteorologist coverage.",
+   "status": "quiet"
+  }
+ },
+ "tier": "neptune",
+ "urgent": []
+}

@@ -1,0 +1,82 @@
+{
+ "at": "2026-12-04T21:28:00Z",
+ "doughcon": {
+  "changed": false,
+  "label": "FADE OUT",
+  "level": 5,
+  "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; its location data was not loading. Unofficial indicator."
+ },
+ "sections": {
+  "iran": {
+   "items": [
+    {
+     "flag": "Single source",
+     "lat": 38.9,
+     "lon": -77,
+     "place": "Washington",
+     "source": "The Times of Israel",
+     "text": "Vice President JD Vance met senior Qatari and Emirati officials at the White House on setting up channels to Tehran, and no direct US–Iran talks are planned, the Times of Israel reports, citing Axios and Channel 12.",
+     "time": "2026-12-04T19:50Z",
+     "url": "https://www.timesofisrael.com/liveblog_entry/report-vance-meets-gulf-officials-to-open-communication-channels-with-tehran/"
+    },
+    {
+     "flag": "Statement by Qatar; single source",
+     "lat": 25.3,
+     "lon": 51.5,
+     "place": "Doha",
+     "source": "The Times of Israel",
+     "text": "Qatar says its emir and President Trump discussed by phone reducing regional tensions, freedom of navigation and Gaza, according to a Reuters report carried by the Times of Israel.",
+     "time": "2026-12-04T20:45Z",
+     "url": "https://www.timesofisrael.com/liveblog_entry/qatars-emir-trump-discuss-regional-diplomacy-maritime-security-and-gaza/"
+    }
+   ],
+   "note": "Vance reportedly met Gulf officials on channels to Tehran; Qatar's emir and Trump spoke.",
+   "status": "new"
+  },
+  "israel": {
+   "items": [
+    {
+     "flag": "Unverified report; single source",
+     "lat": 33.9,
+     "lon": 35.5,
+     "place": "Beirut",
+     "source": "The Times of Israel",
+     "text": "The US is preparing an international effort to help Lebanon bring weapons under state control and to fund recovery, with an announcement possible as soon as next week, Israel's Channel 12 reports, as relayed by the Times of Israel.",
+     "time": "2026-12-04T20:43Z",
+     "url": "https://www.timesofisrael.com/liveblog_entry/us-planning-initiative-to-aid-lebanons-recovery-and-strengthen-state-control-over-arms-report/"
+    }
+   ],
+   "note": "Reported US plan to back Lebanon's government and army.",
+   "status": "new"
+  },
+  "ukrwar": {
+   "items": [
+    {
+     "flag": "Developing; single source for casualty figures",
+     "lat": 50.5,
+     "lon": 30.5,
+     "place": "Kyiv",
+     "source": "The Kyiv Independent",
+     "text": "Russian ballistic missiles struck homes in Kyiv on Friday evening, killing at least one person and injuring two, with children feared trapped under rubble, the Kyiv Independent reports; the story is still developing.",
+     "time": "2026-12-04T19:37Z",
+     "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/"
+    }
+   ],
+   "note": "Russian ballistic missile attack on Kyiv with casualties.",
+   "status": "alert"
+  }
+ },
+ "tier": "mars",
+ "urgent": [
+  {
+   "flag": "Developing; single source for casualty figures",
+   "lat": 50.5,
+   "lon": 30.5,
+   "place": "Kyiv",
+   "source": "The Kyiv Independent",
+   "text": "Russian ballistic missiles struck homes in Kyiv on Friday evening, killing at least one person and injuring two, with children feared trapped under rubble, the Kyiv Independent reports; the story is still developing.",
+   "time": "2026-12-04T19:37Z",
+   "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/"
+  }
+ ]
+}
