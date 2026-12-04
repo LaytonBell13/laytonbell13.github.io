@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-04T13:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; its location data was not loading. Unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [],
+      "note": "No confirmed US–Iran developments beyond the already reported, unverified Iranian mine claims.",
+      "status": "quiet"
+    },
+    "israel": {
+      "items": [],
+      "note": "No new Israel/Gaza/Lebanon/Yemen developments confirmed since the last reports.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Update; claims by a party to the conflict; single source",
+          "source": "Kyiv Independent",
+          "text": "UPDATE: Russian attacks killed at least 11 people and injured 77 across Ukraine over the past day, local authorities say; Energy Minister Denys Shmyhal says Russia hit the energy sector more than 40 times in the first three days of winter, the Kyiv Independent reports.",
+          "time": "2026-12-04T12:55Z",
+          "url": "https://kyivindependent.com/at-least-11-killed-77-injured-in-russian-attacks-across-ukraine-over-past-day-as-moscow-ramps-up-strikes-on-ukrainian-energy-infrastructure/"
+        },
+        {
+          "flag": "Single source",
+          "lat": 50.8,
+          "lon": 4.4,
+          "place": "Brussels",
+          "source": "Kyiv Independent",
+          "text": "The European Commission says there can be no peace talks affecting Europe without Europe present, answering Russian suggestions that it be left out; the Kremlin says there is no need to include it, the Kyiv Independent reports.",
+          "time": "2026-12-04T13:10Z",
+          "url": "https://kyivindependent.com/eu-slaps-back-against-russian-propaganda-plot-to-exclude-bloc-from-peace-talks/"
+        }
+      ],
+      "note": "Daily toll of at least 11 dead; EU insists on a seat in any peace talks.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}

@@ -1,35 +1,35 @@
 {
-  "at": "2026-12-03T13:46:00Z",
+  "at": "2026-12-04T13:46:00Z",
   "items": [
     {
-      "text": "Russian attacks killed 33 people and injured 124 across Ukraine over the past day, including 10 killed in Kyiv on Wednesday, the Kyiv Independent reports.",
-      "topic": "Ukraine war",
-      "url": "https://kyivindependent.com/russian-attacks-kill-33-injure-124-across-ukraine-over-past-day-after-massive-daytime-attack-hits-kyiv/"
+      "text": "Five people were killed in an incident Thursday evening at Russia's main nuclear weapons research center in Sarov; the cause was not given, and Russian officials say radiation levels are normal.",
+      "topic": "Russia nuclear center",
+      "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
     },
     {
-      "text": "A new Russian drone attack on Kyiv on Thursday, which damaged shopping malls, has killed five people, city officials said.",
-      "topic": "Kyiv strikes",
-      "url": "https://www.ukrinform.net/rubric-ato/4191292-death-toll-from-russian-attack-on-kyiv-rises-to-five.html"
-    },
-    {
-      "text": "Iran's Revolutionary Guards say a tanker hit a sea mine in the Strait of Hormuz; this is not independently verified.",
+      "text": "Iran's Revolutionary Guard says three more tankers hit naval mines in the strait, a claim Reuters could not verify.",
       "topic": "Strait of Hormuz",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+      "url": "https://jpost.com/middle-east/iran-news/article-917101"
     },
     {
-      "text": "Saudi officials say debris from an intercepted Houthi missile injured at least four people in Riyadh, while the Houthis say Saudi jets carried out 124 air strikes in Yemen on Wednesday (not confirmed by the Saudi-led coalition).",
-      "topic": "Saudi Arabia and Yemen",
-      "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+      "text": "Russian attacks killed at least 11 people and injured 77 across Ukraine over the past day, local authorities say.",
+      "topic": "Ukraine war",
+      "url": "https://kyivindependent.com/at-least-11-killed-77-injured-in-russian-attacks-across-ukraine-over-past-day-as-moscow-ramps-up-strikes-on-ukrainian-energy-infrastructure/"
     },
     {
-      "text": "Russia's Defence Ministry claims it shot down 918 Ukrainian drones overnight.",
-      "topic": "Drone war",
-      "url": "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage"
+      "text": "The Saudi-led coalition says it intercepted a Houthi cruise missile aimed at Riyadh.",
+      "topic": "Saudi Arabia and Houthis",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
     },
     {
-      "text": "The Pentagon said it is aware of a reported Chinese space weapon test, and President Trump said the US is looking into it.",
-      "topic": "China and space",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376492/trump-touts-us-space-tests-after-report-chinese-anti-satellite-weapon"
+      "text": "Israel's prime minister has reportedly proposed to President Trump strikes including Iranian energy and civilian infrastructure, and Trump is still weighing options (unverified, from unnamed US officials).",
+      "topic": "Iran",
+      "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-pushing-trump-to-approve-military-op-that-would-see-thousands-of-iranian-civilians-killed-report/"
+    },
+    {
+      "text": "Russia is demanding the release of a state TV correspondent detained by US authorities and warns of reciprocal action; DHS says he is subject to removal and will stay in ICE custody during proceedings.",
+      "topic": "US and Russia",
+      "url": "https://kyivindependent.com/russia-threatens-response-after-us-detains-state-tv-reporter"
     }
   ],
   "note": "Overnight summary"
