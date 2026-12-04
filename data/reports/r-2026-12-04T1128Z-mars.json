@@ -1,0 +1,113 @@
+{
+  "at": "2026-12-04T11:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness. Unofficial indicator."
+  },
+  "sections": {
+    "flights": {
+      "items": [],
+      "note": "No new military air or naval moves found in the past few hours.",
+      "status": "quiet"
+    },
+    "indpak": {
+      "items": [],
+      "note": "No new India–Pakistan items found.",
+      "status": "quiet"
+    },
+    "iran": {
+      "items": [
+        {
+          "flag": "Single source",
+          "lat": 35.7,
+          "lon": 51.4,
+          "place": "Tehran",
+          "source": "Dawn",
+          "text": "Pakistan's Prime Minister Shehbaz Sharif met Iranian President Masoud Pezeshkian in Tehran on the sidelines of the Economic Cooperation Organization summit, Dawn reports; the article did not describe any US–Iran mediation results.",
+          "time": "2026-12-04T07:18Z",
+          "url": "https://www.dawn.com/news/2048980/pm-shehbaz-holds-bilateral-meeting-with-iranian-president-on-sidelines-of-eco-meeting-in-tehran"
+        }
+      ],
+      "note": "Pakistan's prime minister is in Tehran for a regional summit and a meeting with Iran's president.",
+      "status": "new"
+    },
+    "israel": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 31.5,
+          "lon": 34.5,
+          "place": "Gaza",
+          "source": "Al Jazeera",
+          "text": "UPDATE: UN Secretary-General António Guterres said Israeli restrictions on essential supplies are severely hampering flood relief in Gaza and urged Israel to remove all obstacles to aid, Al Jazeera reports.",
+          "time": "2026-12-04T09:09Z",
+          "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza"
+        }
+      ],
+      "note": "UN chief urges Israel to remove aid obstacles as storms flood Gaza.",
+      "status": "new"
+    },
+    "nk": {
+      "items": [],
+      "note": "No new North Korea security items confirmed from approved sources.",
+      "status": "quiet"
+    },
+    "pizzint": {
+      "items": [],
+      "note": "No new Hormuz shipping warnings or transit news",
+      "status": "quiet"
+    },
+    "russia": {
+      "items": [
+        {
+          "flag": "Safety statements are Russian officials' claims",
+          "lat": 54.9,
+          "lon": 43.3,
+          "place": "Sarov",
+          "source": "Al Jazeera",
+          "text": "Five people were killed in an incident on the evening of Dec. 3 at Russia's main nuclear weapons research center in Sarov; officials say radiation levels are normal and there is no threat to people or the environment, Al Jazeera reports. The cause was not given.",
+          "time": "2026-12-04",
+          "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
+        }
+      ],
+      "note": "Deadly incident at Sarov nuclear research center; officials report normal radiation.",
+      "status": "alert"
+    },
+    "taiwan": {
+      "items": [],
+      "note": "No new Taiwan Strait developments found from approved sources.",
+      "status": "quiet"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Unverified; OSINT; single source",
+          "lat": 45.3,
+          "lon": 37.4,
+          "place": "Temryuk",
+          "source": "Ukrinform",
+          "text": "Russia's Temryuk seaport, used to supply occupied Crimea, was reportedly attacked overnight, Ukrinform says, citing the Telegram channel ASTRA; regional authorities had not reported any damage.",
+          "time": "2026-12-04T10:26",
+          "url": "https://www.ukrinform.net/rubric-ato/4191605-russian-port-used-to-supply-occupied-crimea-attacked-in-krasnodar-region-media.html"
+        }
+      ],
+      "note": "Reported overnight attack on Russia's Temryuk port.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": [
+    {
+      "flag": "Safety statements are Russian officials' claims",
+      "lat": 54.9,
+      "lon": 43.3,
+      "place": "Sarov",
+      "source": "Al Jazeera",
+      "text": "Five people were killed in an incident on the evening of Dec. 3 at Russia's main nuclear weapons research center in Sarov; officials say radiation levels are normal and there is no threat to people or the environment, Al Jazeera reports. The cause was not given.",
+      "time": "2026-12-04",
+      "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
+    }
+  ]
+}
