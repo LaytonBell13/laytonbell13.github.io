@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-04T04:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; its location data was not loading. Unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [],
+      "note": "No new US–Iran developments confirmed since the last reports.",
+      "status": "quiet"
+    },
+    "israel": {
+      "items": [
+        {
+          "lat": 31.3,
+          "lon": 34.3,
+          "place": "Khan Younis",
+          "source": "UN News",
+          "text": "The UN says the latest winter storms damaged or flooded more than 2,800 shelters in Gaza and a five-year-old boy reportedly drowned near Khan Younis; it says restrictions on essential supplies and equipment continue to hamper relief.",
+          "time": "2026-12-03",
+          "url": "https://news.un.org/en/story/2026/12/1168928"
+        },
+        {
+          "flag": "Claims by parties to the conflict; unverified; single source",
+          "lat": 15.4,
+          "lon": 44.2,
+          "place": "Sanaa",
+          "source": "CBS News",
+          "text": "Saudi-backed Yemeni government forces claimed they killed 327 Houthi fighters in a few hours, while Houthi-run media said a Saudi attack near Sanaa killed eight children, CBS News reports; neither claim is independently verified.",
+          "time": "2026-12-03T17:25Z",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+        }
+      ],
+      "note": "UN reports storm flooding in Gaza shelters; Yemen government forces claim heavy Houthi losses.",
+      "status": "new"
+    },
+    "ukrwar": {
+      "items": [
+        {
+          "flag": "Claim by a party to the conflict; single source",
+          "lat": 55.8,
+          "lon": 37.6,
+          "place": "Moscow",
+          "source": "Kyiv Independent",
+          "text": "Kremlin spokesman Dmitry Peskov said Russia would be forced to respond in kind if Poland shoots down Russian missiles over Ukraine, an idea Polish officials have proposed; he did not say what the response would be, the Kyiv Independent reports.",
+          "time": "2026-12-03T23:39Z",
+          "url": "https://kyivindependent.com/kremlin-threatens-symmetrical-actions-if-poland-shoots-down-russian-missiles-over-ukraine/"
+        }
+      ],
+      "note": "Kremlin warns of a response if Poland shoots down Russian missiles over Ukraine.",
+      "status": "new"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
