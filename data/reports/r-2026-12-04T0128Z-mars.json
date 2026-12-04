@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-04T01:28:00Z",
+  "doughcon": {
+    "changed": false,
+    "label": "FADE OUT",
+    "level": 5,
+    "note": "PizzINT shows DOUGHCON 5, lowest state of readiness; its location data was not loading. Unofficial indicator."
+  },
+  "sections": {
+    "iran": {
+      "items": [
+        {
+          "flag": "Unverified; single source",
+          "source": "The Times of Israel",
+          "text": "New York Times reporter Jonathan Swan, citing unnamed US officials, said Netanyahu has proposed operations to Trump that include hitting Iran's energy and civilian infrastructure at a very high civilian cost, and that Trump is still weighing options, the Times of Israel reports; the article carries no response from either government.",
+          "time": "2026-12-04",
+          "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-pushing-trump-to-approve-military-op-that-would-see-thousands-of-iranian-civilians-killed-report/"
+        }
+      ],
+      "note": "Unverified report that Netanyahu is pressing Trump to approve new military operations against Iran.",
+      "status": "new"
+    },
+    "israel": {
+      "items": [
+        {
+          "flag": "Update; claim by a party to the conflict; single source",
+          "lat": 24.7,
+          "lon": 46.7,
+          "place": "Riyadh",
+          "source": "CBS News",
+          "text": "UPDATE: The Saudi-led coalition said it intercepted a Houthi cruise missile over Riyadh and promised a firm response to Houthi attacks on civilians, CBS News reports.",
+          "time": "2026-12-03T20:57Z",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+        }
+      ],
+      "note": "Saudi-led coalition says it intercepted a Houthi cruise missile over Riyadh.",
+      "status": "new"
+    },
+    "ukrwar": {
+      "items": [],
+      "note": "No new Ukraine war developments found since the last reports.",
+      "status": "quiet"
+    }
+  },
+  "tier": "mars",
+  "urgent": []
+}
