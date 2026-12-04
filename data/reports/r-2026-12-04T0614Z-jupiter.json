@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-04T06:14:00Z",
+  "sections": {
+    "china": {
+      "items": [
+        {
+          "flag": "Update",
+          "lat": 38.9,
+          "lon": -77,
+          "place": "Washington",
+          "source": "Al Jazeera",
+          "text": "UPDATE: At a Senate Banking Committee hearing, Nvidia CEO Jensen Huang said the company's chips are being smuggled to China inside computers; the committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not appear Dec. 17.",
+          "time": "2026-12-03",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways"
+        },
+        {
+          "flag": "Single source",
+          "source": "South China Morning Post",
+          "text": "South China Morning Post headlined that China vows to engage both US parties in Congress as chip curbs loom (headline only; article could not be opened).",
+          "time": "2026-12-03 (date not confirmed on the article)",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376787/china-vows-engage-both-us-parties-congress-chip-curbs-loom"
+        }
+      ],
+      "note": "Nvidia's CEO testified to the Senate on China chip smuggling; SCMP headlines a Chinese pledge of outreach to Congress.",
+      "status": "new"
+    },
+    "latam": {
+      "items": [],
+      "note": "No new development confirmed from an approved source since the last report.",
+      "status": "quiet"
+    },
+    "russia": {
+      "items": [],
+      "note": "No new US–Russia development found since the last report.",
+      "status": "quiet"
+    },
+    "ukraine": {
+      "items": [],
+      "note": "No new US–Ukraine development found since the last report.",
+      "status": "quiet"
+    }
+  },
+  "tier": "jupiter",
+  "urgent": []
+}
