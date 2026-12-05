@@ -1,0 +1,94 @@
+{
+ "at": "2026-12-05T19:30:00Z",
+ "doughcon": {
+  "changed": false,
+  "label": "Not current",
+  "level": null,
+  "note": "No current DOUGHCON reading: the only copy available was saved Dec. 4 at 23:02 UTC and showed 5. Unofficial indicator."
+ },
+ "sections": {
+  "flights": {
+   "items": [],
+   "note": "No new military air or naval movements found.",
+   "status": "quiet"
+  },
+  "indpak": {
+   "items": [],
+   "note": "No new India–Pakistan developments found.",
+   "status": "quiet"
+  },
+  "iran": {
+   "items": [],
+   "note": "No new US–Iran developments confirmed beyond those already reported.",
+   "status": "quiet"
+  },
+  "israel": {
+   "items": [
+    {
+     "lat": 25.3,
+     "lon": 51.5,
+     "place": "Doha",
+     "source": "The Times of Israel (AFP)",
+     "text": "Iranian Foreign Minister Araghchi and Saudi Foreign Minister Faisal bin Farhan met in Doha as Houthi–Saudi fighting intensified. Iran's Foreign Ministry says they agreed on the need to prevent escalation, AFP reports.",
+     "time": "2026-12-05T19:04Z",
+     "url": "https://www.timesofisrael.com/liveblog_entry/top-diplomats-of-iran-and-saudi-arabia-meet-in-doha-amid-fight-with-houthis/"
+    },
+    {
+     "lat": 33.9,
+     "lon": 35.5,
+     "place": "Beirut",
+     "source": "The Times of Israel",
+     "text": "Hezbollah leader Naim Qassem says protests will continue indefinitely against the Lebanese cabinet's referral of a seized-explosives case to the judiciary, and that the group does not intend to clash with the army. The army reported 13 arrests and five soldiers wounded.",
+     "time": "2026-12-05T16:28Z",
+     "url": "https://www.timesofisrael.com/hezbollah-chief-vows-protests-to-continue-accuses-beirut-of-cowing-to-israel-and-us"
+    }
+   ],
+   "note": "Iran's and Saudi Arabia's foreign ministers met in Doha; Hezbollah says its protests in Lebanon will continue.",
+   "status": "new"
+  },
+  "nk": {
+   "items": [],
+   "note": "No new North Korea developments found in the past few hours.",
+   "status": "quiet"
+  },
+  "pizzint": {
+   "items": [],
+   "note": "No new Hormuz shipping warnings or transit news",
+   "status": "quiet"
+  },
+  "taiwan": {
+   "items": [
+    {
+     "flag": "Single source",
+     "lat": 25,
+     "lon": 121.5,
+     "place": "Taiwan",
+     "source": "Taipei Times",
+     "text": "Taiwan's President Lai Ching-te said strengthening self-defense, including a larger defense budget, is a duty for all Taiwanese and should not be seen as provoking China.",
+     "time": "2026-12-05",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868957"
+    }
+   ],
+   "note": "President Lai says a stronger defense, including a bigger budget, is a duty and not a provocation.",
+   "status": "new"
+  },
+  "ukrwar": {
+   "items": [
+    {
+     "flag": "Claim by a party",
+     "lat": 56.2,
+     "lon": 43.5,
+     "place": "Dzerzhinsk",
+     "source": "Kyiv Independent",
+     "text": "Ukraine's General Staff says its forces struck the Sverdlov explosives plant in Dzerzhinsk and an ammunition arsenal in Russia's Nizhny Novgorod region on Friday, damaging production lines and assembly points. The extent of the damage is not established.",
+     "time": "2026-12-05T13:53Z",
+     "url": "https://kyivindependent.com/ukraine-strikes-key-russian-explosives-factory-ammunition-depot-general-staff-confirms-2/"
+    }
+   ],
+   "note": "Ukraine says it struck an explosives plant and an ammunition arsenal in Russia's Nizhny Novgorod region.",
+   "status": "new"
+  }
+ },
+ "tier": "mars",
+ "urgent": []
+}
