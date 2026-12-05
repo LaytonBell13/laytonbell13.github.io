@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-05T18:28:00Z",
+ "doughcon": {
+  "changed": false,
+  "label": "Not current",
+  "level": null,
+  "note": "No current DOUGHCON reading: the only copy available was saved Dec. 4 at 23:02 UTC and showed 5. Unofficial indicator."
+ },
+ "sections": {
+  "iran": {
+   "items": [],
+   "note": "No new US–Iran developments confirmed beyond those already reported.",
+   "status": "quiet"
+  },
+  "israel": {
+   "items": [
+    {
+     "flag": "Claim by a party",
+     "lat": 32.9,
+     "lon": 35.9,
+     "place": "Southern Syria",
+     "source": "The Times of Israel",
+     "text": "UPDATE: Israel's military says it found rifles, an explosive belt and an RPG on six gunmen killed Friday after they approached the border in southern Syria. It says it cannot yet tell who they were or whether they belonged to a group.",
+     "time": "2026-12-05T16:16Z",
+     "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-it-found-rifles-explosives-rpg-on-bodies-of-6-gunmen-who-neared-border-in-syria/"
+    },
+    {
+     "flag": "Claim by a party",
+     "lat": 16.7,
+     "lon": 42,
+     "place": "Farasan Islands",
+     "source": "Al Jazeera",
+     "text": "UPDATE: The Saudi-led coalition says a Houthi ballistic missile hit a floating pier at a Red Sea port in the Farasan Islands, causing limited damage and no casualties. Houthi-affiliated media report 12 people injured in coalition air raids in Sanaa.",
+     "time": "2026-12-05",
+     "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
+    }
+   ],
+   "note": "Israel details weapons found on six gunmen killed near the Syria border; the Saudi-led coalition reports a Houthi missile hit on a Red Sea pier.",
+   "status": "new"
+  },
+  "ukrwar": {
+   "items": [],
+   "note": "No new Ukraine war developments confirmed beyond those already reported.",
+   "status": "quiet"
+  }
+ },
+ "tier": "mars",
+ "urgent": []
+}

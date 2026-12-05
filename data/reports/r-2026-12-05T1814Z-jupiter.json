@@ -1,0 +1,60 @@
+{
+ "at": "2026-12-05T18:14:00Z",
+ "sections": {
+  "china": {
+   "items": [
+    {
+     "flag": "Unverified, Single source",
+     "lat": 38.9,
+     "lon": -77,
+     "place": "Washington",
+     "source": "Fox News",
+     "text": "Hackers most likely linked to China breached US government networks, including systems used by the CIA, FBI and Agriculture Department, using an AI tool, Fox News reported, citing a New York Times report based on unnamed investigators and experts; the page carried no response from the agencies or China.",
+     "time": "2026-12-05T00:23Z",
+     "url": "https://www.foxnews.com/us/china-linked-hackers-likely-behind-ai-driven-breaches-cia-fbi-usda-networks-report"
+    }
+   ],
+   "note": "China-linked hackers are reported as the likely culprits in breaches of US agencies.",
+   "status": "new"
+  },
+  "latam": {
+   "items": [],
+   "note": "No new US–Latin America development confirmed since the last report.",
+   "status": "quiet"
+  },
+  "russia": {
+   "items": [
+    {
+     "flag": "Update",
+     "lat": 25.8,
+     "lon": -80.4,
+     "place": "Miami",
+     "source": "The Japan Times",
+     "text": "UPDATE: The Japan Times also reports that Putin is set to skip the Trump-hosted G20 summit in Florida, adding a second approved outlet to the earlier single-source item; only the headline could be read.",
+     "time": "2026-12-05",
+     "url": "https://japantimes.co.jp/news/2026/12/05/world/politics/putin-skip-trump-g20-florida"
+    }
+   ],
+   "note": "A second approved outlet also reports that Putin is set to skip the Miami G20.",
+   "status": "new"
+  },
+  "ukraine": {
+   "items": [
+    {
+     "flag": "Update",
+     "lat": 55.8,
+     "lon": 37.6,
+     "place": "Moscow",
+     "source": "The Moscow Times",
+     "text": "UPDATE: The Kremlin said on Dec. 5 that it wants European states to clarify their position before any change to the Ukraine talks format, after a Dec. 4 call by Ukraine, European states, the EU and NATO, following a consultation US envoys joined, for talks including Russia and the US to begin soon; The Moscow Times cited Reuters and Russian state media.",
+     "time": "2026-12-05T15:15Z",
+     "url": "https://www.themoscowtimes.com/2026/12/05/kremlin-says-it-wants-europeans-to-clarify-position-on-ukraine-talks-a812460"
+    }
+   ],
+   "note": "The Kremlin wants Europeans to clarify their position before the talks format changes.",
+   "status": "new"
+  }
+ },
+ "tier": "jupiter",
+ "urgent": []
+}
