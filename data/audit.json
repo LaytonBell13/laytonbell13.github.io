@@ -1,58 +1,58 @@
 {
-  "at": "2026-11-29T16:25:00Z",
-  "checked": 10,
-  "issues": [
-    {
-      "problem": "Adviser's statement is not in the article; the CENTCOM rebuttal and no-toll parts are supported",
-      "text": "Iran: CENTCOM rebuts navy chief claims; adviser to Supreme Leader says Iran won't reopen strait (Mars)",
-      "url": "https://www.briefs.co/news/u-s-central-command-rebuts-iran-navy-chief-s-claims-on-ship/"
-    },
-    {
-      "problem": "Unverified: nbcnews.com page blocks automated fetching and a search found no matching coverage",
-      "text": "Two Italian technicians killed in Kuwait; Italy and Kuwait blame Iranian drone (Mars)",
-      "url": "https://www.nbcnews.com/world/middle-east/two-italians-killed-attack-kuwait-site-iran-denies-involvement-rcna611491"
-    },
-    {
-      "problem": "Yunlin 'flip' overstated: the page says it was a razor-thin DPP lead heading for recounts; the page has no warplane/warship figures",
-      "text": "Taiwan local elections results; 33 warplanes, 8 warships (Mars)",
-      "url": "https://focustaiwan.tw/politics/202611285002"
-    },
-    {
-      "problem": "The 162/141 Air Force figures are not in the Al Jazeera article; a search also did not confirm them",
-      "text": "Russian drones kill 10 civilians; Ukraine Air Force 162 launched, 141 downed (Mars)",
-      "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
-    },
-    {
-      "problem": "Unapproved source: briefs.co (before source rules)",
-      "text": "Iran: CENTCOM rebuts navy chief claims (Mars)",
-      "url": "https://www.briefs.co/news/u-s-central-command-rebuts-iran-navy-chief-s-claims-on-ship/"
-    },
-    {
-      "problem": "Unapproved source: dailybeirut.com (before source rules)",
-      "text": "Iran army chief says Hormuz closed until seven conditions met (Mars)",
-      "url": "https://dailybeirut.com/en/world/iran-army-chief-orders-tighter-strait-of-hormuz-closure/"
-    },
-    {
-      "problem": "Lookalike domain: cbnc.com (not cnbc.com; self-described conservative news site, not CNBC) (before source rules)",
-      "text": "Iran deputy navy chief says blockade-breaking plans ready (Mars)",
-      "url": "https://cbnc.com/centcom-iran-no-longer-has-a-navy-blockade-threat/"
-    },
-    {
-      "problem": "Unapproved source: news.jkn.co.kr (before source rules)",
-      "text": "World of Warcraft Downdetector reports (Mercury)",
-      "url": "https://news.jkn.co.kr/editions/english/post/1130413"
-    },
-    {
-      "problem": "Unapproved source: news.jkn.co.kr (before source rules)",
-      "text": "Fortnite Downdetector reports (Mercury)",
-      "url": "https://news.jkn.co.kr/editions/english/post/1130360"
-    },
-    {
-      "problem": "Link is not the article: kyivindependent.com home page (before source rules)",
-      "text": "Ukraine drone attack on Moscow Oblast; Rubicon base hit (Mars)",
-      "url": "https://kyivindependent.com/"
-    }
-  ],
-  "ok": 6,
-  "summary": "6 of 10 items confirmed; 3 had a detail the source did not support, 1 could not be read (NBC blocks fetching). Only 11 items were posted in the past 7 days and none were urgent, so 10 of the 11 were checked. Source audit: 4 items from unapproved sites (briefs.co, dailybeirut.com, news.jkn.co.kr x2), 1 lookalike domain (cbnc.com), 1 home-page link (kyivindependent.com); all predate the source rules."
+ "at": "2026-11-29T16:25:00Z",
+ "checked": 10,
+ "issues": [
+  {
+   "problem": "Adviser's statement is not in the article; the CENTCOM rebuttal and no-toll parts are supported",
+   "text": "Iran: CENTCOM rebuts navy chief claims; adviser to Supreme Leader says Iran won't reopen strait (Mars)",
+   "url": "https://www.briefs.co/news/u-s-central-command-rebuts-iran-navy-chief-s-claims-on-ship/"
+  },
+  {
+   "problem": "Unverified: nbcnews.com page blocks automated fetching and a search found no matching coverage",
+   "text": "Two Italian technicians killed in Kuwait; Italy and Kuwait blame Iranian drone (Mars)",
+   "url": "https://www.nbcnews.com/world/middle-east/two-italians-killed-attack-kuwait-site-iran-denies-involvement-rcna611491"
+  },
+  {
+   "problem": "Yunlin 'flip' overstated: the page says it was a razor-thin DPP lead heading for recounts; the page has no warplane/warship figures",
+   "text": "Taiwan local elections results; 33 warplanes, 8 warships (Mars)",
+   "url": "https://focustaiwan.tw/politics/202611285002"
+  },
+  {
+   "problem": "The 162/141 Air Force figures are not in the Al Jazeera article; a search also did not confirm them",
+   "text": "Russian drones kill 10 civilians; Ukraine Air Force 162 launched, 141 downed (Mars)",
+   "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
+  },
+  {
+   "problem": "Unapproved source: briefs.co (before source rules)",
+   "text": "Iran: CENTCOM rebuts navy chief claims (Mars)",
+   "url": "https://www.briefs.co/news/u-s-central-command-rebuts-iran-navy-chief-s-claims-on-ship/"
+  },
+  {
+   "problem": "Unapproved source: dailybeirut.com (before source rules)",
+   "text": "Iran army chief says Hormuz closed until seven conditions met (Mars)",
+   "url": "https://dailybeirut.com/en/world/iran-army-chief-orders-tighter-strait-of-hormuz-closure/"
+  },
+  {
+   "problem": "Lookalike domain: cbnc.com (not cnbc.com; self-described conservative news site, not CNBC) (before source rules)",
+   "text": "Iran deputy navy chief says blockade-breaking plans ready (Mars)",
+   "url": "https://cbnc.com/centcom-iran-no-longer-has-a-navy-blockade-threat/"
+  },
+  {
+   "problem": "Unapproved source: news.jkn.co.kr (before source rules)",
+   "text": "World of Warcraft Downdetector reports (Mercury)",
+   "url": "https://news.jkn.co.kr/editions/english/post/1130413"
+  },
+  {
+   "problem": "Unapproved source: news.jkn.co.kr (before source rules)",
+   "text": "Fortnite Downdetector reports (Mercury)",
+   "url": "https://news.jkn.co.kr/editions/english/post/1130360"
+  },
+  {
+   "problem": "Link is not the article: kyivindependent.com home page (before source rules)",
+   "text": "Ukraine drone attack on Moscow Oblast; Rubicon base hit (Mars)",
+   "url": "https://kyivindependent.com/"
+  }
+ ],
+ "ok": 6,
+ "summary": "6 of 10 items confirmed; 3 had a detail the source did not support, 1 could not be read (NBC blocks fetching). Only 11 items were posted in the past 7 days and none were urgent, so 10 of the 11 were checked. Source audit: 4 items from unapproved sites (briefs.co, dailybeirut.com, news.jkn.co.kr x2), 1 lookalike domain (cbnc.com), 1 home-page link (kyivindependent.com); all predate the source rules."
 }
