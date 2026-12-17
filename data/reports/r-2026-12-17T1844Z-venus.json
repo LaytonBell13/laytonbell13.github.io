@@ -1,12 +1,1 @@
-{
- "at": "2026-12-17T18:44:00Z",
- "sections": {
-  "markets": {
-   "items": [],
-   "note": "Midday run (1:44 PM ET); current Dec 17 2026 figures appeared only on unapproved sites, so nothing is posted. Tracker left unchanged (last confirmed close Nov 27).",
-   "status": "quiet"
-  }
- },
- "tier": "venus",
- "urgent": []
-}
+{"at": "2026-12-17T18:44:00Z", "sections": {"markets": {"items": [], "note": "Midday run (1:44 PM ET); current Dec 17 2026 figures appeared only on unapproved sites, so nothing is posted. Tracker left unchanged (last confirmed close Nov 27).", "status": "quiet"}}, "tier": "venus", "urgent": []}
