@@ -1,1 +1,39 @@
-{"at": "2026-12-12T09:28:00Z", "doughcon": {"changed": false, "label": "FADE OUT", "level": 5, "note": "DOUGHCON 5 on a stored copy of the PizzINT page retrieved Dec. 11 at 13:40 UTC, so the current level is not confirmed. Unofficial indicator."}, "sections": {"iran": {"items": [], "note": "No new US–Iran developments confirmed from approved sources beyond items already reported.", "status": "quiet"}, "israel": {"items": [], "note": "No new Israel, Gaza, Lebanon or Yemen developments confirmed from approved sources beyond items already reported.", "status": "quiet"}, "ukrwar": {"items": [{"flag": "Update", "lat": 47.8, "lon": 35.1, "place": "Zaporizhzhia", "source": "Kyiv Independent", "text": "UPDATE: The Kyiv Independent reports that Russian attacks across Ukraine killed 31 people and injured 92 over the past day, a period that includes the strikes on public transport in Zaporizhzhia. Single source for the nationwide total.", "time": "2026-12-12", "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"}], "note": "Past-day toll from Russian attacks across Ukraine reported at 31 killed.", "status": "new"}}, "tier": "mars", "urgent": []}
+{
+ "at": "2026-12-12T09:28:00Z",
+ "doughcon": {
+  "changed": false,
+  "label": "FADE OUT",
+  "level": 5,
+  "note": "DOUGHCON 5 on a stored copy of the PizzINT page retrieved Dec. 11 at 13:40 UTC, so the current level is not confirmed. Unofficial indicator."
+ },
+ "sections": {
+  "iran": {
+   "items": [],
+   "note": "No new US–Iran developments confirmed from approved sources beyond items already reported.",
+   "status": "quiet"
+  },
+  "israel": {
+   "items": [],
+   "note": "No new Israel, Gaza, Lebanon or Yemen developments confirmed from approved sources beyond items already reported.",
+   "status": "quiet"
+  },
+  "ukrwar": {
+   "items": [
+    {
+     "flag": "Update",
+     "lat": 47.8,
+     "lon": 35.1,
+     "place": "Zaporizhzhia",
+     "source": "Kyiv Independent",
+     "text": "UPDATE: The Kyiv Independent reports that Russian attacks across Ukraine killed 31 people and injured 92 over the past day, a period that includes the strikes on public transport in Zaporizhzhia. Single source for the nationwide total.",
+     "time": "2026-12-12",
+     "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
+    }
+   ],
+   "note": "Past-day toll from Russian attacks across Ukraine reported at 31 killed.",
+   "status": "new"
+  }
+ },
+ "tier": "mars",
+ "urgent": []
+}
