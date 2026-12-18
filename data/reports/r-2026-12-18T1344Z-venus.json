@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-18T13:44:00Z",
+  "sections": {
+    "predict": {
+      "items": [],
+      "note": "No dated prediction-market moves from the last 24 hours found on approved sources; results were older or undated.",
+      "status": "quiet"
+    }
+  },
+  "tier": "venus",
+  "urgent": []
+}
