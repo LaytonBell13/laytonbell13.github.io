@@ -1,1 +1,27 @@
-{"at": "2026-12-17T22:13:00Z", "sections": {"china": {"items": [], "note": "No new US–China development confirmed from an approved source in the last ~5 hours.", "status": "quiet"}, "latam": {"items": [], "note": "No new Venezuela/Latin America development confirmed from an approved source in the last ~5 hours.", "status": "quiet"}, "russia": {"items": [], "note": "No new US–Russia development confirmed from an approved source in the last ~5 hours.", "status": "quiet"}, "ukraine": {"items": [], "note": "No new US–Ukraine development confirmed from an approved source in the last ~5 hours; latest coverage is still the Dec. 11 holiday-ceasefire and prisoner-swap announcement.", "status": "quiet"}}, "tier": "jupiter", "urgent": []}
+{
+ "at": "2026-12-17T22:13:00Z",
+ "sections": {
+  "china": {
+   "items": [],
+   "note": "No new US–China development confirmed from an approved source in the last ~5 hours.",
+   "status": "quiet"
+  },
+  "latam": {
+   "items": [],
+   "note": "No new Venezuela/Latin America development confirmed from an approved source in the last ~5 hours.",
+   "status": "quiet"
+  },
+  "russia": {
+   "items": [],
+   "note": "No new US–Russia development confirmed from an approved source in the last ~5 hours.",
+   "status": "quiet"
+  },
+  "ukraine": {
+   "items": [],
+   "note": "No new US–Ukraine development confirmed from an approved source in the last ~5 hours; latest coverage is still the Dec. 11 holiday-ceasefire and prisoner-swap announcement.",
+   "status": "quiet"
+  }
+ },
+ "tier": "jupiter",
+ "urgent": []
+}

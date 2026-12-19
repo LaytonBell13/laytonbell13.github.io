@@ -1,1 +1,25 @@
-{"at": "2026-12-18T13:44:00Z", "items": [{"text": "A Ukrainian official claimed a strike hit the Kamensky Combine, a major Russian chemical and rocket-fuel component plant in Rostov Oblast, on Dec. 18; damage is unverified and the source is single.", "topic": "Ukraine war", "url": "https://kyivindependent.com/one-of-russias-largest-chemical-plants-reportedly-hit-in-attack-on-rostov-oblast/"}, {"text": "Ukraine's General Staff says a Ukrainian strike disrupted a Russian order for 250 Iskander missiles and all planned Yars missiles; this is a claim by a party to the war, not independently verified.", "topic": "Ukraine war", "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-disrupts-production-of-250-russian-iskander-missiles-all-planned-yars-missiles-general-staff-says/"}, {"text": "Ukraine's emergency service says a Russian double-tap drone strike in Zaporizhzhia injured five rescue workers on Dec. 17 (single source).", "topic": "Ukraine war", "url": "https://kyivindependent.com/russian-double-tap-strike-injures-5-rescue-workers-in-zaporizhzhia"}, {"text": "Otherwise a quiet night: no new Iran, Israel, Taiwan, weather, cyber, outage or homeland developments were confirmed.", "topic": "All other channels"}], "note": "Overnight summary"}
+{
+ "at": "2026-12-18T13:44:00Z",
+ "items": [
+  {
+   "text": "A Ukrainian official claimed a strike hit the Kamensky Combine, a major Russian chemical and rocket-fuel component plant in Rostov Oblast, on Dec. 18; damage is unverified and the source is single.",
+   "topic": "Ukraine war",
+   "url": "https://kyivindependent.com/one-of-russias-largest-chemical-plants-reportedly-hit-in-attack-on-rostov-oblast/"
+  },
+  {
+   "text": "Ukraine's General Staff says a Ukrainian strike disrupted a Russian order for 250 Iskander missiles and all planned Yars missiles; this is a claim by a party to the war, not independently verified.",
+   "topic": "Ukraine war",
+   "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-disrupts-production-of-250-russian-iskander-missiles-all-planned-yars-missiles-general-staff-says/"
+  },
+  {
+   "text": "Ukraine's emergency service says a Russian double-tap drone strike in Zaporizhzhia injured five rescue workers on Dec. 17 (single source).",
+   "topic": "Ukraine war",
+   "url": "https://kyivindependent.com/russian-double-tap-strike-injures-5-rescue-workers-in-zaporizhzhia"
+  },
+  {
+   "text": "Otherwise a quiet night: no new Iran, Israel, Taiwan, weather, cyber, outage or homeland developments were confirmed.",
+   "topic": "All other channels"
+  }
+ ],
+ "note": "Overnight summary"
+}
