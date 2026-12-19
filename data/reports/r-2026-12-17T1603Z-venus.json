@@ -1,12 +1,1 @@
-{
- "at": "2026-12-17T16:03:00Z",
- "sections": {
-  "markets": {
-   "items": [],
-   "note": "Mid-morning run (11:03 AM ET); no dated Dec 16-17 2026 market reports from approved outlets found. Tracker left unchanged (last confirmed close Nov 27).",
-   "status": "quiet"
-  }
- },
- "tier": "venus",
- "urgent": []
-}
+{"at": "2026-12-17T16:03:00Z", "sections": {"markets": {"items": [], "note": "Mid-morning run (11:03 AM ET); no dated Dec 16-17 2026 market reports from approved outlets found. Tracker left unchanged (last confirmed close Nov 27).", "status": "quiet"}}, "tier": "venus", "urgent": []}

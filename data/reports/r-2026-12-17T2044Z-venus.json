@@ -1,12 +1,1 @@
-{
- "at": "2026-12-17T20:44:00Z",
- "sections": {
-  "markets": {
-   "items": [],
-   "note": "Afternoon run (3:44 PM ET, market still open); no dated Dec 17 2026 market reports from approved outlets found (results were 2025 articles or unapproved sites). Tracker left unchanged (last confirmed close Nov 27).",
-   "status": "quiet"
-  }
- },
- "tier": "venus",
- "urgent": []
-}
+{"at": "2026-12-17T20:44:00Z", "sections": {"markets": {"items": [], "note": "Afternoon run (3:44 PM ET, market still open); no dated Dec 17 2026 market reports from approved outlets found (results were 2025 articles or unapproved sites). Tracker left unchanged (last confirmed close Nov 27).", "status": "quiet"}}, "tier": "venus", "urgent": []}
