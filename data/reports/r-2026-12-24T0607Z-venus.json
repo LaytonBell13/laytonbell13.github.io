@@ -1,1 +1,12 @@
-{"at": "2026-12-24T06:07:00Z", "sections": {"markets": {"items": [], "note": "Catch-up run after the Dec 23 post-close run was interrupted; no dated Dec 23 2026 close reports from approved outlets found (results were other dates or unapproved sites). Tracker left unchanged.", "status": "quiet"}}, "tier": "venus", "urgent": []}
+{
+ "at": "2026-12-24T06:07:00Z",
+ "sections": {
+  "markets": {
+   "items": [],
+   "note": "Catch-up run after the Dec 23 post-close run was interrupted; no dated Dec 23 2026 close reports from approved outlets found (results were other dates or unapproved sites). Tracker left unchanged.",
+   "status": "quiet"
+  }
+ },
+ "tier": "venus",
+ "urgent": []
+}

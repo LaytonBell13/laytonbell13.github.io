@@ -1,1 +1,28 @@
-{"at": "2026-12-19T22:28:00Z", "doughcon": {"changed": false, "label": "UNREADABLE", "level": null, "note": "PizzINT page could not be fetched this run, so the DOUGHCON level is not confirmed. Unofficial indicator."}, "sections": {"iran": {"items": [], "note": "No new US–Iran developments confirmed from approved sources in the last ~90 minutes.", "status": "quiet"}, "israel": {"items": [], "note": "No new Israel, Gaza, Lebanon or Yemen developments confirmed from approved sources beyond items already reported.", "status": "quiet"}, "ukrwar": {"items": [], "note": "No new Ukraine war developments confirmed from approved sources beyond items already reported.", "status": "quiet"}}, "tier": "mars", "urgent": []}
+{
+ "at": "2026-12-19T22:28:00Z",
+ "doughcon": {
+  "changed": false,
+  "label": "UNREADABLE",
+  "level": null,
+  "note": "PizzINT page could not be fetched this run, so the DOUGHCON level is not confirmed. Unofficial indicator."
+ },
+ "sections": {
+  "iran": {
+   "items": [],
+   "note": "No new US–Iran developments confirmed from approved sources in the last ~90 minutes.",
+   "status": "quiet"
+  },
+  "israel": {
+   "items": [],
+   "note": "No new Israel, Gaza, Lebanon or Yemen developments confirmed from approved sources beyond items already reported.",
+   "status": "quiet"
+  },
+  "ukrwar": {
+   "items": [],
+   "note": "No new Ukraine war developments confirmed from approved sources beyond items already reported.",
+   "status": "quiet"
+  }
+ },
+ "tier": "mars",
+ "urgent": []
+}

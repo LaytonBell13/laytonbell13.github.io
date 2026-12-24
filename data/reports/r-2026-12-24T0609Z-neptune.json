@@ -1,1 +1,12 @@
-{"at": "2026-12-24T06:09:00Z", "sections": {"weather": {"items": [], "note": "Nothing new: no new verified NWS products, USGS-qualifying earthquakes or tsunami messages found; the multi-day holiday storm reported earlier continues.", "status": "quiet"}}, "tier": "neptune", "urgent": []}
+{
+ "at": "2026-12-24T06:09:00Z",
+ "sections": {
+  "weather": {
+   "items": [],
+   "note": "Nothing new: no new verified NWS products, USGS-qualifying earthquakes or tsunami messages found; the multi-day holiday storm reported earlier continues.",
+   "status": "quiet"
+  }
+ },
+ "tier": "neptune",
+ "urgent": []
+}
