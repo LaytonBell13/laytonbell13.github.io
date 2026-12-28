@@ -1,16 +1,1 @@
-{
- "at": "2026-12-27T13:44:00Z",
- "items": [
-  {
-   "text": "Trump said Dec 24 he will sign a bipartisan bill tightening China's access to advanced AI chips and chipmaking equipment; China's Commerce Ministry said Dec 25 it would take \"resolute countermeasures\" if it becomes law (Beijing's claim).",
-   "topic": "US–China",
-   "url": "https://www.dawn.com/news/2053733"
-  },
-  {
-   "text": "Otherwise the night was quiet: no new US–Iran, Israel, Ukraine war, weather, outage, cyber or homeland developments were confirmed from approved sources.",
-   "topic": "Overall",
-   "url": "https://claude.ai/artifact/4FhUgzH1FaZrGbrxQeYcmD"
-  }
- ],
- "note": "Overnight summary"
-}
+{"at":"2026-12-27T13:44:00Z","items":[{"text":"Trump said Dec 24 he will sign a bipartisan bill tightening China's access to advanced AI chips and chipmaking equipment; China's Commerce Ministry said Dec 25 it would take \"resolute countermeasures\" if it becomes law (Beijing's claim).","topic":"US–China","url":"https://www.dawn.com/news/2053733"},{"text":"Otherwise the night was quiet: no new US–Iran, Israel, Ukraine war, weather, outage, cyber or homeland developments were confirmed from approved sources.","topic":"Overall","url":"https://claude.ai/artifact/4FhUgzH1FaZrGbrxQeYcmD"}],"note":"Overnight summary"}
