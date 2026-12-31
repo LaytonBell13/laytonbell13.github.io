@@ -1,1 +1,18 @@
-{"at": "2026-12-27T16:25:00Z", "checked": 4, "issues": [{"problem": "Unapproved source: abcnews.com (approved domain is abcnews.go.com); content itself matches the article", "text": "Ongoing holiday storm: flood watch for 50M+ people, Gulf Coast to Northeast (Neptune)", "url": "https://abcnews.com/US/holiday-week-storm-underway-severe-weather/story?id=139121430"}, {"problem": "Minor: fetched copy (Dec 14) showed 5%, live odds could not be checked; market figures move, not counted as wrong", "text": "Kalshi market on US-Iran diplomatic meeting before Jan 1, 2027 about 6% (Venus)", "url": "https://kalshi.com/markets/kxusiranmeeting/when-will-the-u-s-and-iran-hold-a-diplomatic-meeting/kxusiranmeeting-27"}], "ok": 4, "summary": "4 of 4 items confirmed (only 4 items were posted in the past 7 days, none urgent); source audit: 1 item from an unapproved domain (abcnews.com, approved is abcnews.go.com), 0 home-page links."}
+{
+ "at": "2026-12-27T16:25:00Z",
+ "checked": 4,
+ "issues": [
+  {
+   "problem": "Unapproved source: abcnews.com (approved domain is abcnews.go.com); content itself matches the article",
+   "text": "Ongoing holiday storm: flood watch for 50M+ people, Gulf Coast to Northeast (Neptune)",
+   "url": "https://abcnews.com/US/holiday-week-storm-underway-severe-weather/story?id=139121430"
+  },
+  {
+   "problem": "Minor: fetched copy (Dec 14) showed 5%, live odds could not be checked; market figures move, not counted as wrong",
+   "text": "Kalshi market on US-Iran diplomatic meeting before Jan 1, 2027 about 6% (Venus)",
+   "url": "https://kalshi.com/markets/kxusiranmeeting/when-will-the-u-s-and-iran-hold-a-diplomatic-meeting/kxusiranmeeting-27"
+  }
+ ],
+ "ok": 4,
+ "summary": "4 of 4 items confirmed (only 4 items were posted in the past 7 days, none urgent); source audit: 1 item from an unapproved domain (abcnews.com, approved is abcnews.go.com), 0 home-page links."
+}
